@@ -1,0 +1,62 @@
+{
+  "schema_version": "secsa.paper_suite.v1",
+  "name": "dbe_paper_smoke",
+  "description": "Small deterministic DBE-KT22 suite for checking paper-table plumbing.",
+  "defaults": {
+    "max_episodes": 50,
+    "min_history": 0,
+    "eval_split": "test",
+    "include_groups": true
+  },
+  "runs": [
+    {
+      "id": "majority_question",
+      "type": "majority_question"
+    },
+    {
+      "id": "majority_kc",
+      "type": "majority_kc"
+    },
+    {
+      "id": "irt_rasch",
+      "type": "irt_rasch"
+    },
+    {
+      "id": "bkt",
+      "type": "bkt"
+    },
+    {
+      "id": "direct_llm_offline",
+      "type": "direct_llm",
+      "options": {
+        "max_episodes": 20
+      }
+    },
+    {
+      "id": "secsa_static_vs_evolving",
+      "type": "secsa_evolution_comparison",
+      "enabled": false,
+      "reason": "Requires a local SECSA graph and cached embedding model.",
+      "options": {
+        "graph_path": "artifacts/graphs/dbe_builder_graph.json",
+        "max_episodes": 20,
+        "allow_model_download": false
+      }
+    },
+    {
+      "id": "agent4edu_official",
+      "type": "agent4edu_official",
+      "enabled": false,
+      "reason": "Requires a local official Agent4Edu checkout.",
+      "required_env": [
+        "AGENT4EDU_ROOT"
+      ],
+      "options": {
+        "agent4edu_root": "$AGENT4EDU_ROOT",
+        "students": "0",
+        "max_steps": 0,
+        "llm_provider": "mock"
+      }
+    }
+  ]
+}

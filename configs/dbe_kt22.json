@@ -1,0 +1,29 @@
+{
+  "dataset": "dbe_kt22",
+  "domain": "database systems",
+  "data_dir": "data/raw/dbe_kt22/2_DBE_KT22_datafiles_100102_csv",
+  "graph_output": "artifacts/graphs/dbe_builder_graph.json",
+  "response_simulation": {
+    "primary_task": "learner_response_simulation",
+    "student_split": {
+      "train_ratio": 0.7,
+      "validation_ratio": 0.1,
+      "test_ratio": 0.2
+    },
+    "history_policy": "chronological_prefix",
+    "predict": [
+      "answer_correctness",
+      "selected_choice"
+    ]
+  },
+  "baselines": [
+    "majority_per_question",
+    "majority_per_kc",
+    "irt",
+    "bkt",
+    "direct_llm",
+    "agent4edu",
+    "secsa_static",
+    "secsa_full"
+  ]
+}

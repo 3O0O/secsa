@@ -1,0 +1,254 @@
+{
+  "schema_version": "secsa.run_manifest.v1",
+  "created_at_utc": "2026-06-10T05:25:03Z",
+  "dataset": "dbe_kt22",
+  "agent": "secsa_static_vs_evolving",
+  "n_eval": 1,
+  "artifact_files": {
+    "summary": "summary.json",
+    "static_packets": "static_packets.jsonl",
+    "evolving_packets": "evolving_packets.jsonl",
+    "evolution_packets": "evolution_packets.jsonl"
+  },
+  "config": {
+    "max_episodes": 10,
+    "min_history": 0,
+    "eval_split": "test",
+    "graph": "secsa_output/dbe_builder_graph.json",
+    "embedding_cache_dir": "/Users/zhaoziming/.cache/huggingface/hub",
+    "llm_model": "deepseek-v4-flash",
+    "llm_reasoning_effort": "",
+    "llm_thinking": "disabled",
+    "run_dir": "artifacts/runs/deepseek_secsa_smoke",
+    "report_output": "artifacts/runs/deepseek_secsa_preflight/report.json",
+    "check_only": false,
+    "skip_llm_preflight": false,
+    "min_choice_prediction_rate": 0.95,
+    "min_correctness_prediction_rate": 0.95,
+    "min_choice_accuracy": 0.0
+  },
+  "summary": {
+    "dataset": "dbe_kt22",
+    "agent": "secsa_static_vs_evolving",
+    "n_episodes": 10,
+    "n_eval": 1,
+    "eval_split": "test",
+    "graph_path": "secsa_output/dbe_builder_graph.json",
+    "evolution_graph_path": "artifacts/runs/deepseek_secsa_smoke/evolving_graph.json",
+    "isolate_evolution_graph": true,
+    "allow_model_download": false,
+    "embedding_cache_dir": "/Users/zhaoziming/.cache/huggingface/hub",
+    "llm": {
+      "provider": "deepseek",
+      "model": "deepseek-v4-flash",
+      "base_url": "https://api.deepseek.com",
+      "temperature": 0.3,
+      "reasoning_effort": "",
+      "thinking": "disabled",
+      "api_key_configured": true,
+      "api_key_envs": [
+        "SECSA_LLM_API_KEY",
+        "SECSA_DEEPSEEK_API_KEY",
+        "DEEPSEEK_API_KEY"
+      ]
+    },
+    "random_seed": 42,
+    "reasoner_ablations": {},
+    "static": {
+      "n": 1,
+      "metrics": {
+        "choice_accuracy": 0.0,
+        "correctness_accuracy": 0.0,
+        "has_choice_prediction": 1.0,
+        "has_correctness_prediction": 1.0,
+        "has_correctness_probability": 0.0,
+        "predicted_choice_is_correct": 0.0,
+        "predicted_correct": 0.0,
+        "predicted_correct_probability": null,
+        "true_choice_is_correct": 1.0,
+        "true_correct": 1.0,
+        "n_classification": 1,
+        "macro_f1": 0.0,
+        "n_probability": 0,
+        "auc": null,
+        "brier_score": null,
+        "expected_calibration_error": null
+      },
+      "wrong_choice_distribution": {
+        "true_wrong": {
+          "n": 0,
+          "counts": {},
+          "distribution": {}
+        },
+        "predicted_wrong": {
+          "n": 1,
+          "counts": {
+            "Access control list and Ownership": 1
+          },
+          "distribution": {
+            "Access control list and Ownership": 1.0
+          }
+        },
+        "js_divergence": null
+      }
+    },
+    "evolving": {
+      "n": 1,
+      "metrics": {
+        "choice_accuracy": 0.0,
+        "correctness_accuracy": 0.0,
+        "has_choice_prediction": 1.0,
+        "has_correctness_prediction": 1.0,
+        "has_correctness_probability": 0.0,
+        "predicted_choice_is_correct": 0.0,
+        "predicted_correct": 0.0,
+        "predicted_correct_probability": null,
+        "true_choice_is_correct": 1.0,
+        "true_correct": 1.0,
+        "n_classification": 1,
+        "macro_f1": 0.0,
+        "n_probability": 0,
+        "auc": null,
+        "brier_score": null,
+        "expected_calibration_error": null
+      },
+      "wrong_choice_distribution": {
+        "true_wrong": {
+          "n": 0,
+          "counts": {},
+          "distribution": {}
+        },
+        "predicted_wrong": {
+          "n": 1,
+          "counts": {
+            "Group membership and Role": 1
+          },
+          "distribution": {
+            "Group membership and Role": 1.0
+          }
+        },
+        "js_divergence": null
+      }
+    },
+    "delta_metrics": {
+      "choice_accuracy": 0.0,
+      "correctness_accuracy": 0.0,
+      "has_choice_prediction": 0.0,
+      "has_correctness_prediction": 0.0,
+      "has_correctness_probability": 0.0,
+      "macro_f1": 0.0,
+      "n_classification": 0,
+      "n_probability": 0,
+      "predicted_choice_is_correct": 0.0,
+      "predicted_correct": 0.0,
+      "true_choice_is_correct": 0.0,
+      "true_correct": 0.0
+    },
+    "n_evolution_updates": 1,
+    "evolution": {
+      "total_evolutions": 2,
+      "episodic_memory_size": 1,
+      "worked_examples": 1,
+      "stats": {
+        "model_updates": 11,
+        "errors_consolidated": 0,
+        "chunks_created": 0
+      },
+      "recent_evolutions": [
+        {
+          "timestamp": "2026-06-10T13:25:02.986729",
+          "type": "model",
+          "changes": [
+            {
+              "node_id": "L3_568",
+              "old_mastery": 0.8,
+              "new_mastery": 0.9,
+              "delta": 1.0,
+              "source_count": 1
+            },
+            {
+              "node_id": "L3_569",
+              "old_mastery": 0.8,
+              "new_mastery": 0.9,
+              "delta": 1.0,
+              "source_count": 1
+            },
+            {
+              "node_id": "L3_570",
+              "old_mastery": 0.8,
+              "new_mastery": 0.9,
+              "delta": 1.0,
+              "source_count": 1
+            },
+            {
+              "node_id": "L3_604",
+              "old_mastery": 0.8,
+              "new_mastery": 0.9,
+              "delta": 1.0,
+              "source_count": 1
+            },
+            {
+              "node_id": "L3_607",
+              "old_mastery": 0.1,
+              "new_mastery": 0.2,
+              "delta": 1.0,
+              "source_count": 3
+            },
+            {
+              "node_id": "L3_608",
+              "old_mastery": 0.1,
+              "new_mastery": 0.2,
+              "delta": 1.0,
+              "source_count": 3
+            },
+            {
+              "node_id": "L3_609",
+              "old_mastery": 0.1,
+              "new_mastery": 0.2,
+              "delta": 1.0,
+              "source_count": 3
+            },
+            {
+              "node_id": "L3_637",
+              "old_mastery": 0.8,
+              "new_mastery": 0.9,
+              "delta": 1.0,
+              "source_count": 1
+            },
+            {
+              "node_id": "L3_638",
+              "old_mastery": 0.8,
+              "new_mastery": 0.9,
+              "delta": 1.0,
+              "source_count": 1
+            },
+            {
+              "node_id": "L3_639",
+              "old_mastery": 0.8,
+              "new_mastery": 0.9,
+              "delta": 1.0,
+              "source_count": 1
+            },
+            {
+              "node_id": "L3_640",
+              "old_mastery": 0.8,
+              "new_mastery": 0.9,
+              "delta": 1.0,
+              "source_count": 1
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-06-10T13:25:02.986981",
+          "type": "context",
+          "changes": [
+            {
+              "action": "store_worked_example",
+              "problem_id": "q_188"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

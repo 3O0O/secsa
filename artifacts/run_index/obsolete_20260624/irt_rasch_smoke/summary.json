@@ -1,0 +1,273 @@
+{
+  "n": 4,
+  "metrics": {
+    "choice_accuracy": 0.0,
+    "correctness_accuracy": 0.5,
+    "has_choice_prediction": 1.0,
+    "has_correctness_prediction": 1.0,
+    "has_correctness_probability": 1.0,
+    "predicted_choice_is_correct": 0.25,
+    "predicted_correct": 0.25,
+    "predicted_correct_probability": 0.4910765928561325,
+    "true_choice_is_correct": 0.25,
+    "true_correct": 0.25,
+    "n_classification": 4,
+    "macro_f1": 0.3333333333333333,
+    "n_probability": 4,
+    "auc": 0.0,
+    "brier_score": 0.2910777420714691,
+    "expected_calibration_error": 0.2410765928561324
+  },
+  "wrong_choice_distribution": {
+    "true_wrong": {
+      "n": 3,
+      "counts": {
+        "3": 1,
+        "drop table R": 1,
+        "{6,7}": 1
+      },
+      "distribution": {
+        "3": 0.3333333333333333,
+        "drop table R": 0.3333333333333333,
+        "{6,7}": 0.3333333333333333
+      }
+    },
+    "predicted_wrong": {
+      "n": 3,
+      "counts": {
+        "1": 1,
+        "Access control list and Ownership": 1,
+        "delete table R": 1
+      },
+      "distribution": {
+        "1": 0.3333333333333333,
+        "Access control list and Ownership": 0.3333333333333333,
+        "delete table R": 0.3333333333333333
+      }
+    },
+    "js_divergence": 1.0
+  },
+  "groups": {
+    "by_question": {
+      "q_10": {
+        "n": 1,
+        "metrics": {
+          "choice_accuracy": 0.0,
+          "correctness_accuracy": 1.0,
+          "has_choice_prediction": 1.0,
+          "has_correctness_prediction": 1.0,
+          "has_correctness_probability": 1.0,
+          "predicted_choice_is_correct": 1.0,
+          "predicted_correct": 0.0,
+          "predicted_correct_probability": 0.4464469618949538,
+          "true_choice_is_correct": 0.0,
+          "true_correct": 0.0,
+          "n_classification": 1,
+          "macro_f1": 0.5,
+          "n_probability": 1,
+          "auc": null,
+          "brier_score": 0.19931488978523434,
+          "expected_calibration_error": 0.4464469618949538
+        }
+      },
+      "q_188": {
+        "n": 1,
+        "metrics": {
+          "choice_accuracy": 0.0,
+          "correctness_accuracy": 0.0,
+          "has_choice_prediction": 1.0,
+          "has_correctness_prediction": 1.0,
+          "has_correctness_probability": 1.0,
+          "predicted_choice_is_correct": 0.0,
+          "predicted_correct": 0.0,
+          "predicted_correct_probability": 0.41383595691797853,
+          "true_choice_is_correct": 1.0,
+          "true_correct": 1.0,
+          "n_classification": 1,
+          "macro_f1": 0.0,
+          "n_probability": 1,
+          "auc": null,
+          "brier_score": 0.34358828540226183,
+          "expected_calibration_error": 0.5861640430820214
+        }
+      },
+      "q_61": {
+        "n": 1,
+        "metrics": {
+          "choice_accuracy": 0.0,
+          "correctness_accuracy": 0.0,
+          "has_choice_prediction": 1.0,
+          "has_correctness_prediction": 1.0,
+          "has_correctness_probability": 1.0,
+          "predicted_choice_is_correct": 0.0,
+          "predicted_correct": 1.0,
+          "predicted_correct_probability": 0.6293871136720798,
+          "true_choice_is_correct": 0.0,
+          "true_correct": 0.0,
+          "n_classification": 1,
+          "macro_f1": 0.0,
+          "n_probability": 1,
+          "auc": null,
+          "brier_score": 0.39612813885647147,
+          "expected_calibration_error": 0.6293871136720798
+        }
+      },
+      "q_85": {
+        "n": 1,
+        "metrics": {
+          "choice_accuracy": 0.0,
+          "correctness_accuracy": 1.0,
+          "has_choice_prediction": 1.0,
+          "has_correctness_prediction": 1.0,
+          "has_correctness_probability": 1.0,
+          "predicted_choice_is_correct": 0.0,
+          "predicted_correct": 0.0,
+          "predicted_correct_probability": 0.4746363389395176,
+          "true_choice_is_correct": 0.0,
+          "true_correct": 0.0,
+          "n_classification": 1,
+          "macro_f1": 0.5,
+          "n_probability": 1,
+          "auc": null,
+          "brier_score": 0.22527965424190866,
+          "expected_calibration_error": 0.4746363389395176
+        }
+      }
+    },
+    "by_kc": {
+      "DELETE": {
+        "n": 1,
+        "metrics": {
+          "choice_accuracy": 0.0,
+          "correctness_accuracy": 0.0,
+          "has_choice_prediction": 1.0,
+          "has_correctness_prediction": 1.0,
+          "has_correctness_probability": 1.0,
+          "predicted_choice_is_correct": 0.0,
+          "predicted_correct": 1.0,
+          "predicted_correct_probability": 0.6293871136720798,
+          "true_choice_is_correct": 0.0,
+          "true_correct": 0.0,
+          "n_classification": 1,
+          "macro_f1": 0.0,
+          "n_probability": 1,
+          "auc": null,
+          "brier_score": 0.39612813885647147,
+          "expected_calibration_error": 0.6293871136720798
+        }
+      },
+      "Difference": {
+        "n": 1,
+        "metrics": {
+          "choice_accuracy": 0.0,
+          "correctness_accuracy": 1.0,
+          "has_choice_prediction": 1.0,
+          "has_correctness_prediction": 1.0,
+          "has_correctness_probability": 1.0,
+          "predicted_choice_is_correct": 1.0,
+          "predicted_correct": 0.0,
+          "predicted_correct_probability": 0.4464469618949538,
+          "true_choice_is_correct": 0.0,
+          "true_correct": 0.0,
+          "n_classification": 1,
+          "macro_f1": 0.5,
+          "n_probability": 1,
+          "auc": null,
+          "brier_score": 0.19931488978523434,
+          "expected_calibration_error": 0.4464469618949538
+        }
+      },
+      "Intersection": {
+        "n": 1,
+        "metrics": {
+          "choice_accuracy": 0.0,
+          "correctness_accuracy": 1.0,
+          "has_choice_prediction": 1.0,
+          "has_correctness_prediction": 1.0,
+          "has_correctness_probability": 1.0,
+          "predicted_choice_is_correct": 1.0,
+          "predicted_correct": 0.0,
+          "predicted_correct_probability": 0.4464469618949538,
+          "true_choice_is_correct": 0.0,
+          "true_correct": 0.0,
+          "n_classification": 1,
+          "macro_f1": 0.5,
+          "n_probability": 1,
+          "auc": null,
+          "brier_score": 0.19931488978523434,
+          "expected_calibration_error": 0.4464469618949538
+        }
+      },
+      "Mandatory Access Control (MAC)": {
+        "n": 1,
+        "metrics": {
+          "choice_accuracy": 0.0,
+          "correctness_accuracy": 0.0,
+          "has_choice_prediction": 1.0,
+          "has_correctness_prediction": 1.0,
+          "has_correctness_probability": 1.0,
+          "predicted_choice_is_correct": 0.0,
+          "predicted_correct": 0.0,
+          "predicted_correct_probability": 0.41383595691797853,
+          "true_choice_is_correct": 1.0,
+          "true_correct": 1.0,
+          "n_classification": 1,
+          "macro_f1": 0.0,
+          "n_probability": 1,
+          "auc": null,
+          "brier_score": 0.34358828540226183,
+          "expected_calibration_error": 0.5861640430820214
+        }
+      },
+      "Query": {
+        "n": 1,
+        "metrics": {
+          "choice_accuracy": 0.0,
+          "correctness_accuracy": 1.0,
+          "has_choice_prediction": 1.0,
+          "has_correctness_prediction": 1.0,
+          "has_correctness_probability": 1.0,
+          "predicted_choice_is_correct": 0.0,
+          "predicted_correct": 0.0,
+          "predicted_correct_probability": 0.4746363389395176,
+          "true_choice_is_correct": 0.0,
+          "true_correct": 0.0,
+          "n_classification": 1,
+          "macro_f1": 0.5,
+          "n_probability": 1,
+          "auc": null,
+          "brier_score": 0.22527965424190866,
+          "expected_calibration_error": 0.4746363389395176
+        }
+      },
+      "SELECT": {
+        "n": 1,
+        "metrics": {
+          "choice_accuracy": 0.0,
+          "correctness_accuracy": 1.0,
+          "has_choice_prediction": 1.0,
+          "has_correctness_prediction": 1.0,
+          "has_correctness_probability": 1.0,
+          "predicted_choice_is_correct": 0.0,
+          "predicted_correct": 0.0,
+          "predicted_correct_probability": 0.4746363389395176,
+          "true_choice_is_correct": 0.0,
+          "true_correct": 0.0,
+          "n_classification": 1,
+          "macro_f1": 0.5,
+          "n_probability": 1,
+          "auc": null,
+          "brier_score": 0.22527965424190866,
+          "expected_calibration_error": 0.4746363389395176
+        }
+      }
+    }
+  },
+  "dataset": "dbe_kt22",
+  "baseline": "rasch_irt",
+  "n_episodes": 30,
+  "n_train": 23,
+  "n_eval": 4,
+  "eval_split": "test",
+  "prior_weight": 3.0
+}

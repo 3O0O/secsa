@@ -1,0 +1,349 @@
+{
+  "schema_version": "secsa.cleanup_manifest.v1",
+  "date": "2026-06-24",
+  "items": [
+    {
+      "path": "physics_data.json",
+      "action": "move",
+      "target": "archive/legacy/physics/physics_data.json",
+      "reason": "legacy physics exploration dataset",
+      "bytes": 53947
+    },
+    {
+      "path": "secsa_student_evidence_graph.json",
+      "action": "move",
+      "target": "archive/legacy/graphs/secsa_student_evidence_graph.json",
+      "reason": "legacy physics-era graph output",
+      "bytes": 180440
+    },
+    {
+      "path": "secsa_train_graph.json",
+      "action": "move",
+      "target": "archive/legacy/graphs/secsa_train_graph.json",
+      "reason": "legacy physics-era train graph",
+      "bytes": 143759
+    },
+    {
+      "path": "SECSA_PPT_DRAFT.md",
+      "action": "move",
+      "target": "archive/legacy/presentation/SECSA_PPT_DRAFT.md",
+      "reason": "historical presentation draft",
+      "bytes": 10486
+    },
+    {
+      "path": "deliverables/secsa_project_presentation",
+      "action": "move",
+      "target": "archive/legacy/presentation/secsa_project_presentation",
+      "reason": "historical generated presentation deliverable",
+      "bytes": 668565
+    },
+    {
+      "path": "legacy",
+      "action": "move",
+      "target": "archive/legacy",
+      "reason": "separate historical artifacts from secsa/legacy compatibility code",
+      "bytes": 0
+    },
+    {
+      "path": "artifacts/pending_delete",
+      "action": "delete",
+      "target": "",
+      "reason": "already marked pending delete; failed/obsolete generated artifacts",
+      "bytes": 4611725694
+    },
+    {
+      "path": ".pytest_cache",
+      "action": "delete",
+      "target": "",
+      "reason": "pytest cache",
+      "bytes": 13989
+    },
+    {
+      "path": ".DS_Store",
+      "action": "delete",
+      "target": "",
+      "reason": "macOS metadata",
+      "bytes": 10244
+    },
+    {
+      "path": "Agent4Edu/.DS_Store",
+      "action": "delete",
+      "target": "",
+      "reason": "macOS metadata",
+      "bytes": 6148
+    },
+    {
+      "path": "kg_embeddings_cache",
+      "action": "delete",
+      "target": "",
+      "reason": "empty cache directory",
+      "bytes": 0
+    },
+    {
+      "path": "tmp",
+      "action": "delete",
+      "target": "",
+      "reason": "empty scratch directory",
+      "bytes": 0
+    },
+    {
+      "path": "Agent4Edu/Code/__pycache__",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 42900
+    },
+    {
+      "path": "Agent4Edu/Code/tools/__pycache__",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 7635
+    },
+    {
+      "path": "experiments/__pycache__",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 4927
+    },
+    {
+      "path": "secsa/__pycache__",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 6885
+    },
+    {
+      "path": "secsa/core/__pycache__",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 10133
+    },
+    {
+      "path": "Agent4Edu/Code/__pycache__/action.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 10474
+    },
+    {
+      "path": "Agent4Edu/Code/__pycache__/config.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 2378
+    },
+    {
+      "path": "Agent4Edu/Code/__pycache__/llm_client.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 9796
+    },
+    {
+      "path": "Agent4Edu/Code/__pycache__/memory.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 9396
+    },
+    {
+      "path": "Agent4Edu/Code/__pycache__/profile.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 4931
+    },
+    {
+      "path": "Agent4Edu/Code/__pycache__/utils.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 5925
+    },
+    {
+      "path": "Agent4Edu/Code/tools/__pycache__/__init__.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 160
+    },
+    {
+      "path": "Agent4Edu/Code/tools/__pycache__/knowledge_proficiency.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 3325
+    },
+    {
+      "path": "Agent4Edu/Code/tools/__pycache__/relation_graph.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 4150
+    },
+    {
+      "path": "experiments/__pycache__/__init__.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 199
+    },
+    {
+      "path": "experiments/__pycache__/common.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 1509
+    },
+    {
+      "path": "experiments/__pycache__/export_agent4edu_dbe.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 3219
+    },
+    {
+      "path": "secsa/__pycache__/__init__.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 2097
+    },
+    {
+      "path": "secsa/__pycache__/env.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 4788
+    },
+    {
+      "path": "secsa/core/__pycache__/__init__.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 1870
+    },
+    {
+      "path": "secsa/core/__pycache__/builder_stats.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 1802
+    },
+    {
+      "path": "secsa/core/__pycache__/builder_types.cpython-312.pyc",
+      "action": "delete",
+      "target": "",
+      "reason": "Python bytecode cache",
+      "bytes": 6461
+    },
+    {
+      "path": "artifacts/runs/agent4edu_bridge_smoke",
+      "action": "index_then_delete",
+      "target": "artifacts/run_index/obsolete_20260624/agent4edu_bridge_smoke",
+      "reason": "obsolete smoke/tuning run; key summaries retained in run_index",
+      "bytes": 131149
+    },
+    {
+      "path": "artifacts/runs/agent4edu_deepseek_smoke",
+      "action": "index_then_delete",
+      "target": "artifacts/run_index/obsolete_20260624/agent4edu_deepseek_smoke",
+      "reason": "obsolete smoke/tuning run; key summaries retained in run_index",
+      "bytes": 180016
+    },
+    {
+      "path": "artifacts/runs/deepseek_secsa_preflight",
+      "action": "index_then_delete",
+      "target": "artifacts/run_index/obsolete_20260624/deepseek_secsa_preflight",
+      "reason": "obsolete smoke/tuning run; key summaries retained in run_index",
+      "bytes": 7724
+    },
+    {
+      "path": "artifacts/runs/deepseek_secsa_smoke",
+      "action": "index_then_delete",
+      "target": "artifacts/run_index/obsolete_20260624/deepseek_secsa_smoke",
+      "reason": "obsolete smoke/tuning run; key summaries retained in run_index",
+      "bytes": 1555765
+    },
+    {
+      "path": "artifacts/runs/deepseek_secsa_smoke_50",
+      "action": "index_then_delete",
+      "target": "artifacts/run_index/obsolete_20260624/deepseek_secsa_smoke_50",
+      "reason": "obsolete smoke/tuning run; key summaries retained in run_index",
+      "bytes": 2016562
+    },
+    {
+      "path": "artifacts/runs/deepseek_secsa_smoke_50_choice_calibrated",
+      "action": "index_then_delete",
+      "target": "artifacts/run_index/obsolete_20260624/deepseek_secsa_smoke_50_choice_calibrated",
+      "reason": "obsolete smoke/tuning run; key summaries retained in run_index",
+      "bytes": 1708455
+    },
+    {
+      "path": "artifacts/runs/deepseek_secsa_smoke_50_choice_source_priority",
+      "action": "index_then_delete",
+      "target": "artifacts/run_index/obsolete_20260624/deepseek_secsa_smoke_50_choice_source_priority",
+      "reason": "obsolete smoke/tuning run; key summaries retained in run_index",
+      "bytes": 1909547
+    },
+    {
+      "path": "artifacts/runs/deepseek_secsa_smoke_50_choicefix",
+      "action": "index_then_delete",
+      "target": "artifacts/run_index/obsolete_20260624/deepseek_secsa_smoke_50_choicefix",
+      "reason": "obsolete smoke/tuning run; key summaries retained in run_index",
+      "bytes": 2024488
+    },
+    {
+      "path": "artifacts/runs/deepseek_secsa_smoke_50_current_effect",
+      "action": "index_then_delete",
+      "target": "artifacts/run_index/obsolete_20260624/deepseek_secsa_smoke_50_current_effect",
+      "reason": "obsolete smoke/tuning run; key summaries retained in run_index",
+      "bytes": 2026522
+    },
+    {
+      "path": "artifacts/runs/deepseek_secsa_smoke_50_kc_anchor",
+      "action": "index_then_delete",
+      "target": "artifacts/run_index/obsolete_20260624/deepseek_secsa_smoke_50_kc_anchor",
+      "reason": "obsolete smoke/tuning run; key summaries retained in run_index",
+      "bytes": 1838887
+    },
+    {
+      "path": "artifacts/runs/deepseek_secsa_smoke_50_kc_gated",
+      "action": "index_then_delete",
+      "target": "artifacts/run_index/obsolete_20260624/deepseek_secsa_smoke_50_kc_gated",
+      "reason": "obsolete smoke/tuning run; key summaries retained in run_index",
+      "bytes": 1703650
+    },
+    {
+      "path": "artifacts/runs/deepseek_secsa_smoke_50_specific_kc_priority",
+      "action": "index_then_delete",
+      "target": "artifacts/run_index/obsolete_20260624/deepseek_secsa_smoke_50_specific_kc_priority",
+      "reason": "obsolete smoke/tuning run; key summaries retained in run_index",
+      "bytes": 1706038
+    },
+    {
+      "path": "artifacts/runs/deepseek_secsa_smoke_50_student_context_t0",
+      "action": "index_then_delete",
+      "target": "artifacts/run_index/obsolete_20260624/deepseek_secsa_smoke_50_student_context_t0",
+      "reason": "obsolete smoke/tuning run; key summaries retained in run_index",
+      "bytes": 1989810
+    },
+    {
+      "path": "artifacts/runs/deepseek_secsa_smoke_50_trigger_choice_free",
+      "action": "index_then_delete",
+      "target": "artifacts/run_index/obsolete_20260624/deepseek_secsa_smoke_50_trigger_choice_free",
+      "reason": "obsolete smoke/tuning run; key summaries retained in run_index",
+      "bytes": 1693334
+    },
+    {
+      "path": "artifacts/runs/irt_rasch_smoke",
+      "action": "index_then_delete",
+      "target": "artifacts/run_index/obsolete_20260624/irt_rasch_smoke",
+      "reason": "obsolete smoke/tuning run; key summaries retained in run_index",
+      "bytes": 38244
+    }
+  ]
+}

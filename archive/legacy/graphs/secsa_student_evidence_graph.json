@@ -1,0 +1,3890 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "layer": "L0",
+      "text": "Is it possible for the small loop to slide down the insulating straight rod if the rod is long enough, the electric field and magnetic field are both uniform and perpendicular to the direction in which the rod is placed, and the electric field strength E and magnetic induction intensity B are slightly larger than the inner diameter of the small loop compared to the diameter of the rod, with the small loop having a mass m, a charge +q, and a coefficient of friction μ for the rod's motion, in the presence of gravity acceleration g?",
+      "solution": "The maximum speed v_{m} during the motion of the small loop is.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 464,
+        "knowledge_code": 226,
+        "know_name": "The motion of charged particles in a composite field (electric field, magnetic field, gravitational field)",
+        "course": "Physics",
+        "exer_content": "Is it possible for the small loop to slide down the insulating straight rod if the rod is long enough, the electric field and magnetic field are both uniform and perpendicular to the direction in which the rod is placed, and the electric field strength E and magnetic induction intensity B are slightly larger than the inner diameter of the small loop compared to the diameter of the rod, with the small loop having a mass m, a charge +q, and a coefficient of friction μ for the rod's motion, in the presence of gravity acceleration g?",
+        "exer_option": "Small loop, stationary release, instantaneous acceleration, a_{0}=g- small loop motion process, maximum acceleration a_{m}=g, maximum speed v_{m}= friction force increases to balance gravity, maximum speed of the ball",
+        "exer_answer": "The maximum speed v_{m} during the process of small loop movement is",
+        "exer_analysis": "The maximum speed v_{m} during the motion of the small loop is.",
+        "score": 1
+      },
+      "id": "q_464"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, the length L is horizontally placed between two parallel plates, and a uniform magnetic field with a magnetic induction intensity B is directed inward perpendicular to the paper surface between the two plates. Both plates are uncharged and the distance between them is L. There is a mass m and a charge q of positive particles, neglecting gravity. The particle is shot horizontally into the magnetic field with a velocity v perpendicular to the magnetic field direction at the midpoint of the two plates. To prevent the particle from hitting the plates, what method can be used? {}{}",
+      "solution": "Make particles speed up.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 181,
+        "knowledge_code": 114,
+        "know_name": "The critical and extremum problems of charged particles in magnetic fields.",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, the length L is horizontally placed between two parallel plates, and a uniform magnetic field with a magnetic induction intensity B is directed inward perpendicular to the paper surface between the two plates. Both plates are uncharged and the distance between them is L. There is a mass m and a charge q of positive particles, neglecting gravity. The particle is shot horizontally into the magnetic field with a velocity v perpendicular to the magnetic field direction at the midpoint of the two plates. To prevent the particle from hitting the plates, what method can be used? {<IMG>}{}",
+        "exer_option": "Make particle speed Make particle speed Make particle speed Make particle speed v",
+        "exer_answer": "Make the particles speed.",
+        "exer_analysis": "Make particles speed up.",
+        "score": 1
+      },
+      "id": "q_181"
+    },
+    {
+      "layer": "L0",
+      "text": "The smooth insulated horizontal plane pulls a charged small ball around the vertical axis O with a light rope in a counterclockwise horizontal uniform circular motion in a uniform strong magnetic field. The direction of the magnetic field is vertically downward in the top view. When the ball moves to point A, the rope suddenly breaks. The following statement is not possible after the rope breaks.",
+      "solution": "The small ball undergoes uniform circular motion counterclockwise as the radius decreases.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1499,
+        "knowledge_code": 94,
+        "know_name": "The motion law of charged particles in a uniform magnetic field",
+        "course": "Physics",
+        "exer_content": "The smooth insulated horizontal plane pulls a charged small ball around the vertical axis O with a light rope in a counterclockwise horizontal uniform circular motion in a uniform strong magnetic field. The direction of the magnetic field is vertically downward in the top view. When the ball moves to point A, the rope suddenly breaks. The following statement is not possible after the rope breaks.",
+        "exer_option": "The ball performs counterclockwise uniform circular motion with constant radius\nThe ball performs counterclockwise uniform circular motion with decreasing radius\nThe ball performs clockwise uniform circular motion with constant radius\nThe ball performs clockwise uniform circular motion with decreasing radius",
+        "exer_answer": "The small ball performs a counterclockwise uniform circular motion with a decreasing radius.",
+        "exer_analysis": "The small ball undergoes uniform circular motion counterclockwise as the radius decreases.",
+        "score": 1
+      },
+      "id": "q_1499"
+    },
+    {
+      "layer": "L0",
+      "text": "What is the motion trajectory of a charged particle in a uniform strong magnetic field when it moves through a thin metal plate without considering gravity and the particle's speed decreases?",
+      "solution": "The particle moves in the direction edcba.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1181,
+        "knowledge_code": 418,
+        "know_name": "The motion of charged particles in a straight boundary magnetic field.",
+        "course": "Physics",
+        "exer_content": "What is the motion trajectory of a charged particle in a uniform strong magnetic field when it moves through a thin metal plate without considering gravity and the particle's speed decreases?",
+        "exer_option": "Particle with positive charge\nParticle moving direction abcde\nParticle moving direction edcba\nThe time used in the upper half of the week is longer than the time used in the lower half of the week.",
+        "exer_answer": "The particle moves in the direction edcba.",
+        "exer_analysis": "The particle moves in the direction edcba.",
+        "score": 1
+      },
+      "id": "q_1181"
+    },
+    {
+      "layer": "L0",
+      "text": "The square region abcd with side length L as shown in the figure contains a uniform magnetic field with the direction perpendicular to the plane of the paper. A charged particle is injected at point M, the midpoint of side ad, with a certain velocity perpendicular to side ad, and exits at point N, the midpoint of side ab, under the sole action of the Lorentz force in the magnetic field, neglecting the effect of gravity. Which of the following statements is correct?",
+      "solution": "Only when the particle is shot into the magnetic field at an increased speed, the particle will undergo circular motion and the radius will increase.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1871,
+        "knowledge_code": 94,
+        "know_name": "The motion law of charged particles in a uniform magnetic field",
+        "course": "Physics",
+        "exer_content": "The square region abcd with side length L as shown in the figure contains a uniform magnetic field with the direction perpendicular to the plane of the paper. A charged particle is injected at point M, the midpoint of side ad, with a certain velocity perpendicular to side ad, and exits at point N, the midpoint of side ab, under the sole action of the Lorentz force in the magnetic field, neglecting the effect of gravity. Which of the following statements is correct? <TARGET>",
+        "exer_option": "Particle, carrying negative charge, Lorentz force, particle doing positive work, particle in magnetic field undergoing circular motion, radius only increases when particle is injected into magnetic field with increased velocity, particle in circular motion with increasing radius.",
+        "exer_answer": "Only when the particle enters the magnetic field with an increased velocity, the particle will perform circular motion and the radius will increase.",
+        "exer_analysis": "Only when the particle is shot into the magnetic field at an increased speed, the particle will undergo circular motion and the radius will increase.",
+        "score": 1
+      },
+      "id": "q_1871"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, there is a uniform and strong magnetic field perpendicular to the paper in the first quadrant. A pair of equal positive and negative particles are shot from the origin along the x-axis at the same speed at a 30° angle. The ratio of the time for the positive and negative particles to move in the magnetic field is .",
+      "solution": "The analysis of the question is 2:1.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1150,
+        "knowledge_code": 418,
+        "know_name": "The motion of charged particles in a straight boundary magnetic field.",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, there is a uniform and strong magnetic field perpendicular to the paper in the first quadrant. A pair of equal positive and negative particles are shot from the origin along the x-axis at the same speed at a 30° angle. The ratio of the time for the positive and negative particles to move in the magnetic field is <TARGET>. <IMG>",
+        "exer_option": "1:2 2:1 1:3 1:1",
+        "exer_answer": "Two to one",
+        "exer_analysis": "The analysis of the question is 2:1.",
+        "score": 1
+      },
+      "id": "q_1150"
+    },
+    {
+      "layer": "L0",
+      "text": "The following statement is incorrect: A particle source at point A in the region of square ABCD with side length l_{0} as shown in the figure, including the boundary, has a uniform strong magnetic field with magnetic induction intensity Ba perpendicular to the paper surface outward. The particle with mass m and charge +q can be emitted in the direction of AB with different emission rates. The gravitational force on the particles is negligible and the interaction between the particles is not considered.",
+      "solution": "The trajectory of particles in a magnetic field is different, and the motion time is definitely different. When particles are emitted from point C, the larger the velocity of the particles, the shorter the motion time in the magnetic field. The farther the point of emission is from point A, the shorter the motion time in the magnetic field.",
+      "score": 0,
+      "wrong_record": "Student Answered Incorrectly",
+      "raw_data": {
+        "exer_id": 1836,
+        "knowledge_code": 418,
+        "know_name": "The motion of charged particles in a straight boundary magnetic field.",
+        "course": "Physics",
+        "exer_content": "The following statement is incorrect: A particle source at point A in the region of square ABCD with side length l_{0} as shown in the figure, including the boundary, has a uniform strong magnetic field with magnetic induction intensity Ba perpendicular to the paper surface outward. The particle with mass m and charge +q can be emitted in the direction of AB with different emission rates. The gravitational force on the particles is negligible and the interaction between the particles is not considered.",
+        "exer_option": "Trajectory Different Particles Magnetic Field Motion Time Certain Different c Point Emitted Particles Incident Velocity Size d Point Emitted Particles Magnetic Field Motion Time Particle Boundary Emission Point Distance a Point Farther Magnetic Field Motion Time Shorter",
+        "exer_answer": "The motion time of particles in different trajectories in a magnetic field is definitely different. When particles are emitted from point C, the larger the velocity of the particles, the shorter the motion time in the magnetic field. The farther the emission point is from point A, the shorter the motion time in the magnetic field.",
+        "exer_analysis": "The trajectory of particles in a magnetic field is different, and the motion time is definitely different. When particles are emitted from point C, the larger the velocity of the particles, the shorter the motion time in the magnetic field. The farther the point of emission is from point A, the shorter the motion time in the magnetic field.",
+        "score": 0
+      },
+      "id": "q_1836"
+    },
+    {
+      "layer": "L0",
+      "text": "The correct statement is: The diagram shows a schematic diagram of a magnetic fluid generator with a strong magnetic field between two parallel metal plates PQ, a plasma beam containing a large number of positively and negatively charged particles is injected into the magnetic field in a direction perpendicular to the magnetic field, and the PQ resistance R is connected.",
+      "solution": "Increasing the velocity of the particles will increase the current.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1023,
+        "knowledge_code": 610,
+        "know_name": "The motion of charged particles in a composite field (electric field, magnetic field)",
+        "course": "Physics",
+        "exer_content": "The correct statement is: The diagram shows a schematic diagram of a magnetic fluid generator with a strong magnetic field between two parallel metal plates PQ, a plasma beam containing a large number of positively and negatively charged particles is injected into the magnetic field in a direction perpendicular to the magnetic field, and the PQ resistance R is connected.",
+        "exer_option": "Option A: The potential of board Q is higher than the potential of board P, and there is a current from b to a in R, only changing the strength of the magnetic field.\nOption B: The current in R remains unchanged, only increasing the speed of the incoming particles.\nOption C: The current in R increases.",
+        "exer_answer": "Increasing the velocity of the particles will increase the current.",
+        "exer_analysis": "Increasing the velocity of the particles will increase the current.",
+        "score": 1
+      },
+      "id": "q_1023"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, two semicircular smooth tracks with the same radius are placed vertically at the same height at both ends of the uniform magnetic field and uniform electric field tracks. Two identical positively charged small balls are regarded as particles and are simultaneously released from the highest point on the left end of the track MN, respectively, and the lowest point on the two tracks.",
+      "solution": "The analysis of the question is: \"Two small balls reach the lowest point of the track with a certain velocity. What is the pressure on the track when the two small balls reach the lowest point of the track?\"",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1536,
+        "knowledge_code": 673,
+        "know_name": "The motion of charged particles in composite fields (magnetic field, gravitational field)",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, two semicircular smooth tracks with the same radius are placed vertically at the same height at both ends of the uniform magnetic field and uniform electric field tracks. Two identical positively charged small balls are regarded as particles and are simultaneously released from the highest point on the left end of the track MN, respectively, and the lowest point on the two tracks.",
+        "exer_option": "Both balls reach the lowest point of the track at the same time. Both balls are able to reach the other end of the track.",
+        "exer_answer": "The speed of the two balls when they reach the lowest point of the orbit is the same as the orbital pressure when the two balls reach the lowest point of the orbit.",
+        "exer_analysis": "The analysis of the question is: \"Two small balls reach the lowest point of the track with a certain velocity. What is the pressure on the track when the two small balls reach the lowest point of the track?\"",
+        "score": 1
+      },
+      "id": "q_1536"
+    },
+    {
+      "layer": "L0",
+      "text": "The corresponding parts of the laptop body and display screen are the magnet and Hall element. When the display screen is opened, the magnet moves away from the Hall element and the computer works normally. When the display screen is closed, the magnet moves closer to the Hall element and the screen goes off, putting the computer into sleep mode. A rectangular semiconductor Hall element with a width of a and length of c has electrically charged particles inside, with a charge of e. The free electrons enter the element from the right, creating a current. The electrons move in a directed manner with a speed of v. When the display screen is closed, the element is in a uniform magnetic field directed vertically downward from the upper surface, causing a voltage U to appear between the front and back surfaces of the element, controlling the screen to turn off.",
+      "solution": "The magnitude of the Lorentz force acting on a free electron.",
+      "score": 0,
+      "wrong_record": "Student Answered Incorrectly",
+      "raw_data": {
+        "exer_id": 1172,
+        "knowledge_code": 477,
+        "know_name": "Cutting-edge technology",
+        "course": "Physics",
+        "exer_content": "The corresponding parts of the laptop body and display screen are the magnet and Hall element. When the display screen is opened, the magnet moves away from the Hall element and the computer works normally. When the display screen is closed, the magnet moves closer to the Hall element and the screen goes off, putting the computer into sleep mode. A rectangular semiconductor Hall element with a width of a and length of c has electrically charged particles inside, with a charge of e. The free electrons enter the element from the right, creating a current. The electrons move in a directed manner with a speed of v. When the display screen is closed, the element is in a uniform magnetic field directed vertically downward from the upper surface, causing a voltage U to appear between the front and back surfaces of the element, controlling the screen to turn off.",
+        "exer_option": "Front surface potential lower than back surface\nVoltage between front and back surfaces is unrelated\nVoltage between front and back surfaces is directly proportional\nFree electrons experience the force of Lorentz with a certain magnitude",
+        "exer_answer": "The magnitude of the Lorentz force acting on a free electron.",
+        "exer_analysis": "The magnitude of the Lorentz force acting on a free electron.",
+        "score": 0
+      },
+      "id": "q_1172"
+    },
+    {
+      "layer": "L0",
+      "text": "In 1930, Lawrence created the world's first cyclotron, as shown in the figure. This accelerator consists of two copper D-shaped boxes D_{1} and D_{2} with a gap between them. Which of the following statements is correct?",
+      "solution": "Ions gain energy from electric fields.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 836,
+        "knowledge_code": 60,
+        "know_name": "Cyclotron",
+        "course": "Physics",
+        "exer_content": "In 1930, Lawrence created the world's first cyclotron, as shown in the figure. This accelerator consists of two copper D-shaped boxes D_{1} and D_{2} with a gap between them. Which of the following statements is correct?",
+        "exer_option": "Ion, electric field, gain, energy, ion accelerator, edge, enter, accelerator, accelerating electric field, period, with, particle, speed, increase, increase, ion, D-shaped, box, ejected, kinetic energy, and voltage related to accelerating electric field.",
+        "exer_answer": "Ion electric field gains energy",
+        "exer_analysis": "Ions gain energy from electric fields.",
+        "score": 1
+      },
+      "id": "q_836"
+    },
+    {
+      "layer": "L0",
+      "text": "The pharmaceutical factory's sewage treatment plant pipeline is installed with a flow meter device as shown in the figure. The insulating material is made of length, width, and height, respectively, as abc. The open ends at both ends are perpendicular to the upper and lower bottom surfaces, and the magnetic induction intensity B is added in the uniform magnetic field. The inner side of the front and back faces is fixed with a metal plate as an electrode, containing a large number of positive and negative ions. The voltage between the two electrodes can be measured using a voltmeter to determine the flow rate q of the sewage flowing from left to right through the device. The correct statement is",
+      "solution": "The higher the potential of the back surface is than the potential of the front surface, the amount of positive or negative ions is irrelevant. The larger the flow rate Q, the greater the voltage U between the two electrodes.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1612,
+        "knowledge_code": 409,
+        "know_name": "Electromagnetic flowmeter",
+        "course": "Physics",
+        "exer_content": "The pharmaceutical factory's sewage treatment plant pipeline is installed with a flow meter device as shown in the figure. The insulating material is made of length, width, and height, respectively, as abc. The open ends at both ends are perpendicular to the upper and lower bottom surfaces, and the magnetic induction intensity B is added in the uniform magnetic field. The inner side of the front and back faces is fixed with a metal plate as an electrode, containing a large number of positive and negative ions. The voltage between the two electrodes can be measured using a voltmeter to determine the flow rate q of the sewage flowing from left to right through the device. The correct statement is <TARGET><IMG>",
+        "exer_option": "The back surface potential is always higher than the front surface potential, regardless of the number of positive and negative ions in the sewage. The number of positive and negative ions in the sewage is the same, and the potential difference between the front and back surfaces is zero. The larger the flow rate Q, the greater the voltage U between the two electrodes. The more ions in the sewage, the greater the voltage U between the two electrodes.",
+        "exer_answer": "The voltage between the two electrodes increases as the flow rate Q increases, regardless of the amount of positive or negative ions.",
+        "exer_analysis": "The higher the potential of the back surface is than the potential of the front surface, the amount of positive or negative ions is irrelevant. The larger the flow rate Q, the greater the voltage U between the two electrodes.",
+        "score": 1
+      },
+      "id": "q_1612"
+    },
+    {
+      "layer": "L0",
+      "text": "The modern mass spectrometer is used to analyze the schematic diagram of ions with a mass much heavier than protons as shown in the figure. The accelerating voltage is constant at the proton entrance, and the proton is stationary at the beginning. It is accelerated by the same accelerating electric field and then leaves the magnetic field after being deflected by a uniform magnetic field. For a certain type of positively charged ion, it is also stationary at the entrance and is accelerated by the same accelerating electric field, and after being deflected by a uniform magnetic field, it still leaves the magnetic field at the same exit. The magnetic induction intensity needs to be increased to 12 times the original value. The mass ratio of ions to protons is about .",
+      "solution": "The analysis of a question is \"144.\"",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1650,
+        "knowledge_code": 657,
+        "know_name": "Mass spectrometer",
+        "course": "Physics",
+        "exer_content": "The modern mass spectrometer is used to analyze the schematic diagram of ions with a mass much heavier than protons as shown in the figure. The accelerating voltage is constant at the proton entrance, and the proton is stationary at the beginning. It is accelerated by the same accelerating electric field and then leaves the magnetic field after being deflected by a uniform magnetic field. For a certain type of positively charged ion, it is also stationary at the entrance and is accelerated by the same accelerating electric field, and after being deflected by a uniform magnetic field, it still leaves the magnetic field at the same exit. The magnetic induction intensity needs to be increased to 12 times the original value. The mass ratio of ions to protons is about <TARGET>.",
+        "exer_option": "11 12 121 144",
+        "exer_answer": "One hundred forty-four",
+        "exer_analysis": "The analysis of a question is \"144.\"",
+        "score": 1
+      },
+      "id": "q_1650"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, a negatively charged slip ring is sleeved on a horizontal, long enough, rough insulating rod, and the entire device is in a uniform strong magnetic field B as shown in the figure. Now, if a horizontal instantaneous velocity is applied to the slip ring to the right, the motion of the slip ring rod may be",
+      "solution": "Always do uniform motion, start deceleration, and finally stop at the pole. First decelerate and then do uniform motion.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1233,
+        "knowledge_code": 673,
+        "know_name": "The motion of charged particles in composite fields (magnetic field, gravitational field)",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, a negatively charged slip ring is sleeved on a horizontal, long enough, rough insulating rod, and the entire device is in a uniform strong magnetic field B as shown in the figure. Now, if a horizontal instantaneous velocity is applied to the slip ring to the right, the motion of the slip ring rod may be <TARGET><IMG>",
+        "exer_option": "Always do uniform motion\nStart doing deceleration\nFinally stop at the pole\nFirst do acceleration\nFinally do uniform motion\nFirst do deceleration\nFinally do uniform motion",
+        "exer_answer": "Always do uniform motion, start deceleration, and finally stop at the pole. First decelerate, then do uniform motion.",
+        "exer_analysis": "Always do uniform motion, start deceleration, and finally stop at the pole. First decelerate and then do uniform motion.",
+        "score": 1
+      },
+      "id": "q_1233"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, the electric field intensity E and the magnetic induction intensity B of the parallel plate device are mutually perpendicular. A charged particle is negligibly affected by gravity and is injected with a velocity v along the dashed line, and then moves in a straight line.",
+      "solution": "Speed v=",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 800,
+        "knowledge_code": 610,
+        "know_name": "The motion of charged particles in a composite field (electric field, magnetic field)",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, the electric field intensity E and the magnetic induction intensity B of the parallel plate device are mutually perpendicular. A charged particle is negligibly affected by gravity and is injected with a velocity v along the dashed line, and then moves in a straight line.",
+        "exer_option": "Definitely carry positive speed v = speed v> particle between the motion of the board is similar to the projectile motion of the particle entering the right end of the parallel plate along the dashed line direction still in a straight line motion",
+        "exer_answer": "Speed v=",
+        "exer_analysis": "Speed v=",
+        "score": 1
+      },
+      "id": "q_800"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, two parallel metal rails are placed in the horizontal plane, and a resistor R is connected between the rails. The metal rod ab is perpendicular to the two rails and maintains good contact. The entire device is placed in a uniform magnetic field with the magnetic field direction perpendicular to the plane of the rails and pointing downwards. Now, the magnetic induction intensity uniformly decreases with time. The correct statement is:",
+      "solution": "The static friction force on ab gradually decreases.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 225,
+        "knowledge_code": 201,
+        "know_name": "Faraday's law of electromagnetic induction",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, two parallel metal rails are placed in the horizontal plane, and a resistor R is connected between the rails. The metal rod ab is perpendicular to the two rails and maintains good contact. The entire device is placed in a uniform magnetic field with the magnetic field direction perpendicular to the plane of the rails and pointing downwards. Now, the magnetic induction intensity uniformly decreases with time. The correct statement is: <TARGET><IMG>",
+        "exer_option": "ab induced current direction b a ab induced current gradually decreases ab received ampere force remains unchanged ab received static friction force gradually decreases",
+        "exer_answer": "The static friction force gradually decreases.",
+        "exer_analysis": "The static friction force on ab gradually decreases.",
+        "score": 1
+      },
+      "id": "q_225"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, two parallel metal plates with a length of 2d and a distance of d are placed horizontally. Now, a small charged ball with mass m and charge q is shot into point P on the lower surface of the plate with a certain horizontal velocity, just enough to shoot out from the lower edge of the plate. If a uniform downward electric field is added between the two plates, the same charged ball is shot into point P with the same velocity, and it just moves horizontally to the right along a straight line while keeping the electric field unchanged. If a uniform vertical magnetic field is added to the plane, the same charged ball is shot into point P with the same velocity, and it just hits the lower plate vertically under the acceleration of gravity g. The following statement is correct:",
+      "solution": "The time of motion between the charged small ball and the plate after the initial velocity is added to the small ball and a uniform strong magnetic field is applied.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 2047,
+        "knowledge_code": 450,
+        "know_name": "The multiple process motion of charged particles in a composite field.",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, two parallel metal plates with a length of 2d and a distance of d are placed horizontally. Now, a small charged ball with mass m and charge q is shot into point P on the lower surface of the plate with a certain horizontal velocity, just enough to shoot out from the lower edge of the plate. If a uniform downward electric field is added between the two plates, the same charged ball is shot into point P with the same velocity, and it just moves horizontally to the right along a straight line while keeping the electric field unchanged. If a uniform vertical magnetic field is added to the plane, the same charged ball is shot into point P with the same velocity, and it just hits the lower plate vertically under the acceleration of gravity g. The following statement is correct: <TARGET><IMG>",
+        "exer_option": "Initial velocity of the small ball with positive charge when shot from point P, direction of the uniform electric field added, direction of the uniform magnetic field added perpendicular to the plane inward B=, time of motion between the plates for the charged small ball after adding the uniform magnetic field",
+        "exer_answer": "The time it takes for the charged ball to move between the plates after adding a uniform magnetic field to the initial velocity of the ball.",
+        "exer_analysis": "The time of motion between the charged small ball and the plate after the initial velocity is added to the small ball and a uniform strong magnetic field is applied.",
+        "score": 1
+      },
+      "id": "q_2047"
+    },
+    {
+      "layer": "L0",
+      "text": "An electrically charged particle is shot into a uniform magnetic field perpendicular to its direction. The particle's trajectory is shown in the figure, with each small segment approximated as a circular arc. The charged particle ionizes the air along its path, causing its energy to gradually decrease while its charge remains constant. Determine the situation in the figure.",
+      "solution": "Particle b moves to a with positive charge.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 305,
+        "knowledge_code": 65,
+        "know_name": "Lorentz force",
+        "course": "Physics",
+        "exer_content": "An electrically charged particle is shot into a uniform magnetic field perpendicular to its direction. The particle's trajectory is shown in the figure, with each small segment approximated as a circular arc. The charged particle ionizes the air along its path, causing its energy to gradually decrease while its charge remains constant. Determine the situation in the figure.",
+        "exer_option": "Particle a moves to particle b with positive charge. Particle b moves to particle a with positive charge. Particle a moves to particle b with negative charge. Particle b moves to particle a with negative charge.",
+        "exer_answer": "Particle b moves to a with positive charge.",
+        "exer_analysis": "Particle b moves to a with positive charge.",
+        "score": 1
+      },
+      "id": "q_305"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, two thin metal wires with mass m and length l are suspended at points a and b on a metal rod cd, placed in a uniform magnetic field. When a current I is passed through the rod, the two suspended wires deviate from the vertical direction by an angle θ and reach an equilibrium state. In order to achieve the minimum magnetic field required for the rod to be in a balanced position, what is the magnitude and direction of the magnetic induction intensity?",
+      "solution": "Parallel suspension line upwards",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1511,
+        "knowledge_code": 632,
+        "know_name": "Mechanical equilibrium problems under the action of Ampere force",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, two thin metal wires with mass m and length l are suspended at points a and b on a metal rod cd, placed in a uniform magnetic field. When a current I is passed through the rod, the two suspended wires deviate from the vertical direction by an angle θ and reach an equilibrium state. In order to achieve the minimum magnetic field required for the rod to be in a balanced position, what is the magnitude and direction of the magnetic induction intensity? <TARGET><IMG>",
+        "exer_option": "Vertical upward\nVertical downward\nParallel\nHanging line downward\nParallel hanging line upward",
+        "exer_answer": "Parallel suspension lines upwards",
+        "exer_analysis": "Parallel suspension line upwards",
+        "score": 1
+      },
+      "id": "q_1511"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, a small charged body with mass m and positive charge q is in a moving uniform magnetic field. The magnetic field is perpendicular to the plane of the paper and directed inward, with a magnetic induction intensity B. In order for it to exert no pressure on the horizontal insulating surface, it should .",
+      "solution": "Cause the magnetic field to move to the left at a certain speed.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 807,
+        "knowledge_code": 65,
+        "know_name": "Lorentz force",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, a small charged body with mass m and positive charge q is in a moving uniform magnetic field. The magnetic field is perpendicular to the plane of the paper and directed inward, with a magnetic induction intensity B. In order for it to exert no pressure on the horizontal insulating surface, it should <TARGET>.",
+        "exer_option": "Increase the value of magnetic induction intensity B\nMove the magnetic field upwards at a certain rate\nMove the magnetic field to the right at a certain rate\nMove the magnetic field to the left at a certain rate",
+        "exer_answer": "Cause the magnetic field to move to the left at a certain speed.",
+        "exer_analysis": "Cause the magnetic field to move to the left at a certain speed.",
+        "score": 1
+      },
+      "id": "q_807"
+    },
+    {
+      "layer": "L0",
+      "text": "The space shown in the figure has a uniform magnetic field with induction intensity B perpendicular to the paper. A sufficiently long insulated straight rod is inclined at an angle θ to the horizontal plane. A charged particle with charge -q and mass m is attached to point A of the rod and is sliding down the rod at rest. The correct statement about the motion of the ball during and after the motion is {}{}",
+      "solution": "The maximum acceleration of the small ball occurs when the velocity of the small ball first increases and then remains constant.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1472,
+        "knowledge_code": 673,
+        "know_name": "The motion of charged particles in composite fields (magnetic field, gravitational field)",
+        "course": "Physics",
+        "exer_content": "The space shown in the figure has a uniform magnetic field with induction intensity B perpendicular to the paper. A sufficiently long insulated straight rod is inclined at an angle θ to the horizontal plane. A charged particle with charge -q and mass m is attached to point A of the rod and is sliding down the rod at rest. The correct statement about the motion of the ball during and after the motion is <TARGET>{<IMG>}{}",
+        "exer_option": "The options of the question are:\n1. The maximum speed of the ball sliding down\n2. The maximum acceleration of the ball sliding down\n3. The acceleration of the ball is always decreasing\n4. The speed of the ball first increases and then remains constant",
+        "exer_answer": "The maximum acceleration of the small ball is when the speed of the small ball first increases and then remains constant as it slides down.",
+        "exer_analysis": "The maximum acceleration of the small ball occurs when the velocity of the small ball first increases and then remains constant.",
+        "score": 1
+      },
+      "id": "q_1472"
+    },
+    {
+      "layer": "L0",
+      "text": "In the figure, the coils ab and bc are concentric circles in the same plane. When a current is passed through a in the clockwise direction, the direction of the induced current in bc as the current in a gradually increases is .",
+      "solution": "b counterclockwise direction\nc clockwise direction",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1817,
+        "knowledge_code": 245,
+        "know_name": "Leng-Chi's Law",
+        "course": "Physics",
+        "exer_content": "In the figure, the coils ab and bc are concentric circles in the same plane. When a current is passed through a in the clockwise direction, the direction of the induced current in bc as the current in a gradually increases is <TARGET>.",
+        "exer_option": "b c both clockwise direction\nb c both counterclockwise direction\nb counterclockwise direction c clockwise direction\nb clockwise direction c counterclockwise direction",
+        "exer_answer": "b counterclockwise c clockwise",
+        "exer_analysis": "b counterclockwise direction\nc clockwise direction",
+        "score": 1
+      },
+      "id": "q_1817"
+    },
+    {
+      "layer": "L0",
+      "text": "Two circular rings A and B are placed on the same horizontal plane. A is uniformly charged insulating ring and B is a conducting ring. A rotates around the center of the ring with a changing angular velocity as shown in the figure. This causes an induced current in B in the direction shown in the figure.",
+      "solution": "A may carry a positive charge, causing a decrease in speed.\nA may carry a positive charge, causing an increase in speed.\nA may carry a negative charge, causing a decrease in speed.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 157,
+        "knowledge_code": 245,
+        "know_name": "Leng-Chi's Law",
+        "course": "Physics",
+        "exer_content": "Two circular rings A and B are placed on the same horizontal plane. A is uniformly charged insulating ring and B is a conducting ring. A rotates around the center of the ring with a changing angular velocity as shown in the figure. This causes an induced current in B in the direction shown in the figure.",
+        "exer_option": "A may carry positive charge, speed decreases\nA may carry positive charge, speed increases\nA may carry negative charge, speed decreases\nA may carry negative charge, speed increases",
+        "exer_answer": "A may carry a positive charge, causing the speed to decrease. A may carry a positive charge, causing the speed to increase. A may carry a negative charge, causing the speed to decrease.",
+        "exer_analysis": "A may carry a positive charge, causing a decrease in speed.\nA may carry a positive charge, causing an increase in speed.\nA may carry a negative charge, causing a decrease in speed.",
+        "score": 1
+      },
+      "id": "q_157"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, three identical charged small balls A, B, and C with mass m and charge +q are thrown horizontally at the same height with initial velocity v_{0}. Ball B is in a vertically downward uniform magnetic field, and ball C is in a uniform electric field directed inward from the vertical plane. Their landing times are t_{A}, t_{B}, t_{C}, and their landing speeds are v_{A}, v_{B}, v_{C}. The following statements are correct:",
+      "solution": "t_A equals t_B equals t_C",
+      "score": 0,
+      "wrong_record": "Student Answered Incorrectly",
+      "raw_data": {
+        "exer_id": 1812,
+        "knowledge_code": 673,
+        "know_name": "The motion of charged particles in composite fields (magnetic field, gravitational field)",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, three identical charged small balls A, B, and C with mass m and charge +q are thrown horizontally at the same height with initial velocity v_{0}. Ball B is in a vertically downward uniform magnetic field, and ball C is in a uniform electric field directed inward from the vertical plane. Their landing times are t_{A}, t_{B}, t_{C}, and their landing speeds are v_{A}, v_{B}, v_{C}. The following statements are correct: <TARGET>",
+        "exer_option": "t_{A}=t_{B}=t_{C} t_{A}=t_{C}>t_{B} v_{B}>v_{A}=v_{C} v_{A}<v_{B}<v_{C}\n\nTranslation:\nt_A = t_B = t_C\nt_A = t_C > t_B\nv_B > v_A = v_C\nv_A < v_B < v_C",
+        "exer_answer": "t_A equals t_B equals t_C",
+        "exer_analysis": "t_A equals t_B equals t_C",
+        "score": 0
+      },
+      "id": "q_1812"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, there is a closed loop coil on the horizontal plane and a bar magnet above the coil. When the magnet is inserted into the coil, an induced current will be generated in the coil. The magnet will be subjected to the force of the coil current. When viewed from above the coil, the direction of the induced current and the force are as follows. Determine if the following statements are correct:",
+      "solution": "No matter whether the N pole is inserted downward or the S pole is inserted downward, the magnet experiences an upward repulsive force.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 487,
+        "knowledge_code": 245,
+        "know_name": "Leng-Chi's Law",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, there is a closed loop coil on the horizontal plane and a bar magnet above the coil. When the magnet is inserted into the coil, an induced current will be generated in the coil. The magnet will be subjected to the force of the coil current. When viewed from above the coil, the direction of the induced current and the force are as follows. Determine if the following statements are correct: <TARGET><IMG>",
+        "exer_option": "When the north pole of a magnet is inserted downward into the coil, it produces a clockwise induced current. When the south pole of a magnet is inserted downward into the coil, it produces a counterclockwise induced current. Whether the north pole or the south pole is inserted downward into the coil, the magnet is subjected to downward gravity. Whether the north pole or the south pole is inserted downward into the coil, the magnet is subjected to upward repulsion.",
+        "exer_answer": "No matter whether the N pole is inserted downward or the S pole is inserted downward, the magnet experiences an upward repulsive force.",
+        "exer_analysis": "No matter whether the N pole is inserted downward or the S pole is inserted downward, the magnet experiences an upward repulsive force.",
+        "score": 1
+      },
+      "id": "q_487"
+    },
+    {
+      "layer": "L0",
+      "text": "How to make the Q coil produce the current in the direction shown in the figure as shown in the figure ?",
+      "solution": "Close the electrical switch K and bring Q close to P.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1363,
+        "knowledge_code": 245,
+        "know_name": "Leng-Chi's Law",
+        "course": "Physics",
+        "exer_content": "How to make the Q coil produce the current in the direction shown in the figure as shown in the figure <IMG>?",
+        "exer_option": "Close the electric key K, then move the R slide to the right. Close the electric key K, then pull out the iron core to the left of P. Close the electric key K, then move Q close to P. No need to close the electric key K, just move Q close to P.",
+        "exer_answer": "Close the electric switch K and bring Q close to P.",
+        "exer_analysis": "Close the electrical switch K and bring Q close to P.",
+        "score": 1
+      },
+      "id": "q_1363"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, a metal ball is hung at point O with an insulated fine wire. The metal ball is pulled away from the equilibrium position and released to swing. During the swinging process, it passes through a horizontal uniform magnetic field region as shown by the dashed lines. The vertical boundary of the magnetic field region is wider than the diameter of the ball, and air resistance is negligible.",
+      "solution": "The metal ball will eventually oscillate within the magnetic field region, conserving mechanical energy.",
+      "score": 0,
+      "wrong_record": "Student Answered Incorrectly",
+      "raw_data": {
+        "exer_id": 816,
+        "knowledge_code": 174,
+        "know_name": "Electromagnetic damping and electromagnetic driving",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, a metal ball is hung at point O with an insulated fine wire. The metal ball is pulled away from the equilibrium position and released to swing. During the swinging process, it passes through a horizontal uniform magnetic field region as shown by the dashed lines. The vertical boundary of the magnetic field region is wider than the diameter of the ball, and air resistance is negligible.",
+        "exer_option": "Metal ball swings, induction current is always generated during the process. Mechanical energy is always conserved during the process of swinging the metal ball. The metal ball will eventually swing in the magnetic field area. Mechanical energy conservation, electromagnetic damping, the metal ball will eventually come to a stop in the vertical upward direction.",
+        "exer_answer": "The metal ball will eventually swing within the magnetic field area, conserving mechanical energy.",
+        "exer_analysis": "The metal ball will eventually oscillate within the magnetic field region, conserving mechanical energy.",
+        "score": 0
+      },
+      "id": "q_816"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, the device closes the copper ring A, which is stationary and suspended on the energized helical tube M end. The axis of the helical tube is perpendicular to the surface of the ring and is aligned with the center of the ring. To bring the copper ring closer to the helical tube, the following operations are carried out.",
+      "solution": "The switch S is connected to the disconnected momentary slide of the slider P sliding towards C.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1492,
+        "knowledge_code": 245,
+        "know_name": "Leng-Chi's Law",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, the device closes the copper ring A, which is stationary and suspended on the energized helical tube M end. The axis of the helical tube is perpendicular to the surface of the ring and is aligned with the center of the ring. To bring the copper ring closer to the helical tube, the following operations are carried out. <TARGET> <IMG>",
+        "exer_option": "Switch S opens to close momentarily\nSwitch S closes to open momentarily\nSlider P slides from C to D during the process",
+        "exer_answer": "The switch S is connected to the disconnected momentary slide P sliding towards C.",
+        "exer_analysis": "The switch S is connected to the disconnected momentary slide of the slider P sliding towards C.",
+        "score": 1
+      },
+      "id": "q_1492"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, two parallel metal rails ab and cd are connected in a uniform strong magnetic field MNPQ. An ideal voltmeter and an ideal ammeter are connected in series. Two metal rods ab and cd move to the right along the rails at the same speed. The following results are correct.",
+      "solution": "Voltage meter reads zero, current meter reads zero.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1637,
+        "knowledge_code": 560,
+        "know_name": "Right-hand rule",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, two parallel metal rails ab and cd are connected in a uniform strong magnetic field MNPQ. An ideal voltmeter and an ideal ammeter are connected in series. Two metal rods ab and cd move to the right along the rails at the same speed. The following results are correct.",
+        "exer_option": "Voltage meter reading, current meter reading, voltage meter no reading, current meter reading, voltage meter reading, current meter no reading, voltage meter no reading, current meter no reading",
+        "exer_answer": "Voltage meter has no reading, current meter has no reading.",
+        "exer_analysis": "Voltage meter reads zero, current meter reads zero.",
+        "score": 1
+      },
+      "id": "q_1637"
+    },
+    {
+      "layer": "L0",
+      "text": "The phenomenon of electromagnetic induction has a wide range of applications in production and life. In industry, it is used to detect whether there are defects in the surface or interior of objects through eddy current testing technology. The principle diagram of the eddy current testing technology shows that when a current is passed through the coil, eddy currents are generated inside the object being tested. By measuring the changes in the current inside the detection coil, the changes in the eddy currents can be determined, thus obtaining information on the location of any internal fractures in the object being tested. Another application example involves an experiment with a coil L, a switch S, and a power supply connected by wires. A jump ring experiment device is placed on the coil L, allowing the iron core to pass through the closed switch S. When the switch is closed, the jump ring immediately jumps up. Both of these application examples are understood correctly.",
+      "solution": "Objects and experimental apparatus that can be detected must be made of conductive materials.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 145,
+        "knowledge_code": 245,
+        "know_name": "Leng-Chi's Law",
+        "course": "Physics",
+        "exer_content": "The phenomenon of electromagnetic induction has a wide range of applications in production and life. In industry, it is used to detect whether there are defects in the surface or interior of objects through eddy current testing technology. The principle diagram of the eddy current testing technology shows that when a current is passed through the coil, eddy currents are generated inside the object being tested. By measuring the changes in the current inside the detection coil, the changes in the eddy currents can be determined, thus obtaining information on the location of any internal fractures in the object being tested. Another application example involves an experiment with a coil L, a switch S, and a power supply connected by wires. A jump ring experiment device is placed on the coil L, allowing the iron core to pass through the closed switch S. When the switch is closed, the jump ring immediately jumps up. Both of these application examples are understood correctly. <TARGET> <IMG>",
+        "exer_option": "The objects and experimental kits that can be detected must be made of conductive materials. The eddy current testing technology uses the principle of mutual inductance to demonstrate the jumping ring experiment and self-induction phenomenon. In the above two application examples, the coil connected to the power supply must use variable AC power. In the above two application examples, the coil connected to the power supply must use constant voltage DC power.",
+        "exer_answer": "Objects and experimental apparatus that can be detected must be made of conductive materials.",
+        "exer_analysis": "Objects and experimental apparatus that can be detected must be made of conductive materials.",
+        "score": 1
+      },
+      "id": "q_145"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, two conductor rods are placed parallel to the smooth guide rail MN in a horizontal position, forming a closed loop circuit. During the process of the bar magnet falling and passing through the plane of the guide rail, the movement of the conductor PQ is as follows.",
+      "solution": "P Q mutually disturb each other.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 900,
+        "knowledge_code": 245,
+        "know_name": "Leng-Chi's Law",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, two conductor rods are placed parallel to the smooth guide rail MN in a horizontal position, forming a closed loop circuit. During the process of the bar magnet falling and passing through the plane of the guide rail, the movement of the conductor PQ is as follows.",
+        "exer_option": "P Q mutually disturb each other\nP Q move away from each other\nP Q both remain still because the polarity of the falling magnet is unknown and cannot be determined",
+        "exer_answer": "P Q mutually disturb each other.",
+        "exer_analysis": "P Q mutually disturb each other.",
+        "score": 1
+      },
+      "id": "q_900"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, the wire frame abcd and the wire AB are in the same plane. The straight wire has a constant current I passing through it. The wire frame moves uniformly from left to right through the straight wire. What is the direction of the current in the wire frame during the process?",
+      "solution": "First abcda, then adcba, finally abcda.",
+      "score": 0,
+      "wrong_record": "Student Answered Incorrectly",
+      "raw_data": {
+        "exer_id": 1875,
+        "knowledge_code": 245,
+        "know_name": "Leng-Chi's Law",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, the wire frame abcd and the wire AB are in the same plane. The straight wire has a constant current I passing through it. The wire frame moves uniformly from left to right through the straight wire. What is the direction of the current in the wire frame during the process?",
+        "exer_option": "First abcda, then adcba\nAfter abcda, then adcba\nAlways adcba\nFirst adcba, then abcda\nAfter adcba, then adcba",
+        "exer_answer": "First abcda, then adcba, and finally abcda.",
+        "exer_analysis": "First abcda, then adcba, finally abcda.",
+        "score": 0
+      },
+      "id": "q_1875"
+    },
+    {
+      "layer": "L0",
+      "text": "In the figure, which of the following situations changes coil a to swing to the right?",
+      "solution": "Closed switch, slide the slider to the right at a constant speed.",
+      "score": 0,
+      "wrong_record": "Student Answered Incorrectly",
+      "raw_data": {
+        "exer_id": 536,
+        "knowledge_code": 245,
+        "know_name": "Leng-Chi's Law",
+        "course": "Physics",
+        "exer_content": "In the figure, which of the following situations changes coil a to swing to the right? <TARGET><IMG>",
+        "exer_option": "Close switch, slide p to the right at a constant speed, close switch, slide p to the left with accelerated movement, close switch, slide p to the left at a constant speed, close switch instantly.",
+        "exer_answer": "Close the switch, slide the slider to the right at a constant speed.",
+        "exer_analysis": "Closed switch, slide the slider to the right at a constant speed.",
+        "score": 0
+      },
+      "id": "q_536"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, the rectangular closed conductor coil has a large enough range of uniform magnetic field motion. The following figure can produce induced current.",
+      "solution": "Rotate around an axis",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1127,
+        "knowledge_code": 609,
+        "know_name": "Conditions for the generation of induced current",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, the rectangular closed conductor coil has a large enough range of uniform magnetic field motion. The following figure can produce induced current. <TARGET>",
+        "exer_option": "Horizontal motion, rotation around an axis",
+        "exer_answer": "Rotate around the axis",
+        "exer_analysis": "Rotate around an axis",
+        "score": 1
+      },
+      "id": "q_1127"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, in 1831 Faraday wrapped two coils around an iron ring. Coil A is connected to a power supply and a sliding rheostat R to form a circuit. Coil B is connected to a switch S and an ammeter G to form another circuit. Through multiple experiments, Faraday finally summarized the conditions for inducing an electric current. Which of the following statements is correct based on the experiment?",
+      "solution": "Closed switch S, sliding potentiometer, sliding the slider to the left, during the sliding process, there is induced current in ammeter G.",
+      "score": 0,
+      "wrong_record": "Student Answered Incorrectly",
+      "raw_data": {
+        "exer_id": 176,
+        "knowledge_code": 118,
+        "know_name": "The magnetic field around the electric current and Ampere's law",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, in 1831 Faraday wrapped two coils around an iron ring. Coil A is connected to a power supply and a sliding rheostat R to form a circuit. Coil B is connected to a switch S and an ammeter G to form another circuit. Through multiple experiments, Faraday finally summarized the conditions for inducing an electric current. Which of the following statements is correct based on the experiment? <TARGET><IMG>",
+        "exer_option": "Closed switch S instantaneous ammeter G with induced current\nClosed switch S instantaneous ammeter G with induced current\nClosed switch S sliding rheostat sliding slider to the left sliding process ammeter G with induced current\nClosed switch S sliding rheostat sliding slider to the left sliding process ammeter G with induced current",
+        "exer_answer": "Closed switch S, sliding potentiometer, sliding the slider to the left, during the sliding process, there is induced current in ammeter G.",
+        "exer_analysis": "Closed switch S, sliding potentiometer, sliding the slider to the left, during the sliding process, there is induced current in ammeter G.",
+        "score": 0
+      },
+      "id": "q_176"
+    },
+    {
+      "layer": "L0",
+      "text": "The basic structure of the electric guitar pickup is shown in the figure. The metal strings near the magnet are magnetized, so when the strings vibrate, the coil generates induced current. The current is amplified through the circuit and transmitted to the speaker to produce sound. Which of the following statements is correct?",
+      "solution": "Removing the magnet from an electric guitar will cause it to not function properly. Increasing the number of coil turns will increase the induced electromotive force in the coil.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1922,
+        "knowledge_code": 245,
+        "know_name": "Leng-Chi's Law",
+        "course": "Physics",
+        "exer_content": "The basic structure of the electric guitar pickup is shown in the figure. The metal strings near the magnet are magnetized, so when the strings vibrate, the coil generates induced current. The current is amplified through the circuit and transmitted to the speaker to produce sound. Which of the following statements is correct?",
+        "exer_option": "Use copper strings electric guitar still can work normally\nRemove the magnet electric guitar cannot work normally\nIncrease the number of coil turns\nIncrease the coil induced electromotive force\nThe direction of the coil current remains unchanged during the string vibration process",
+        "exer_answer": "Remove the magnetic pickup from the electric guitar cannot work properly increase the number of coil turns increase the coil induced electromotive force.",
+        "exer_analysis": "Removing the magnet from an electric guitar will cause it to not function properly. Increasing the number of coil turns will increase the induced electromotive force in the coil.",
+        "score": 1
+      },
+      "id": "q_1922"
+    },
+    {
+      "layer": "L0",
+      "text": "A closed circular coil is placed in a uniform magnetic field at t=0. If the magnetic field lines are perpendicular to the plane of the coil and pass through the coil inwards, the relationship between the magnetic induction intensity and time is shown in the graph. Determine the magnitude and direction of the induced current in the coil within 0 to 2 seconds.",
+      "solution": "The size remains unchanged, clockwise.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1005,
+        "knowledge_code": 245,
+        "know_name": "Leng-Chi's Law",
+        "course": "Physics",
+        "exer_content": "A closed circular coil is placed in a uniform magnetic field at t=0. If the magnetic field lines are perpendicular to the plane of the coil and pass through the coil inwards, the relationship between the magnetic induction intensity and time is shown in the graph. Determine the magnitude and direction of the induced current in the coil within 0 to 2 seconds.",
+        "exer_option": "Gradually increase, counterclockwise, gradually decrease, clockwise, no change in size, clockwise, no change in size, first clockwise, then counterclockwise.",
+        "exer_answer": "The size remains unchanged, clockwise.",
+        "exer_analysis": "The size remains unchanged, clockwise.",
+        "score": 1
+      },
+      "id": "q_1005"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, a long U-shaped smooth metal guide rail is placed on a horizontal plane, forming an angle θ with the horizontal plane. The parallel distance between MNPQ is L. The magnetic induction intensity B of the guide rail plane in a uniform magnetic field is perpendicular to the guide rail. The resistance of the metal rod ab is negligible. The rod ab starts to slide along the guide rail while remaining perpendicular to the two guide rails. The rod ab is in good contact with the two guide rails. The resistance R is connected to the circuit when the rod ab is inserted, and the charge amount q of a certain cross section of the rod ab flows through the rod at a speed of υ. The metal rod ab is in this process",
+      "solution": "The downward displacement generates Joule heat when the maximum Ampere force is applied to sinθ-mv^{2}.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 483,
+        "knowledge_code": 178,
+        "know_name": "The problem of sliding rods in electromagnetic induction.",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, a long U-shaped smooth metal guide rail is placed on a horizontal plane, forming an angle θ with the horizontal plane. The parallel distance between MNPQ is L. The magnetic induction intensity B of the guide rail plane in a uniform magnetic field is perpendicular to the guide rail. The resistance of the metal rod ab is negligible. The rod ab starts to slide along the guide rail while remaining perpendicular to the two guide rails. The rod ab is in good contact with the two guide rails. The resistance R is connected to the circuit when the rod ab is inserted, and the charge amount q of a certain cross section of the rod ab flows through the rod at a speed of υ. The metal rod ab is in this process <TARGET>",
+        "exer_option": "Acceleration, downward, displacement, generate, Joule heat, sinθ-mv^{2}, subjected to, maximum, Ampere force",
+        "exer_answer": "The maximum Ampere force is generated when there is a downward displacement, resulting in Joule heating, and the formula is sinθ-mv^{2}.",
+        "exer_analysis": "The downward displacement generates Joule heat when the maximum Ampere force is applied to sinθ-mv^{2}.",
+        "score": 1
+      },
+      "id": "q_483"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, two smooth metal rods PQ and MN are placed horizontally on two smooth tracks. Under the action of an external force, the motion of PQ is towards the right under the action of a magnetic force. The possible motion of PQ is .",
+      "solution": "Acceleration to the left, deceleration to the right.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 261,
+        "knowledge_code": 653,
+        "know_name": "Electromotive force of a moving conductor",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, two smooth metal rods PQ and MN are placed horizontally on two smooth tracks. Under the action of an external force, the motion of PQ is towards the right under the action of a magnetic force. The possible motion of PQ is <TARGET>.",
+        "exer_option": "Acceleration to the right\nAcceleration to the left\nDeceleration to the right\nDeceleration to the left",
+        "exer_answer": "Acceleration to the left, deceleration to the right.",
+        "exer_analysis": "Acceleration to the left, deceleration to the right.",
+        "score": 1
+      },
+      "id": "q_261"
+    },
+    {
+      "layer": "L0",
+      "text": "Three straight wires PQR with current flowing through them are placed parallel and perpendicular to the plane of the paper. The direction of the current in each wire is perpendicular to the plane of the paper, and the distance between any two wires is equal. The direction of the magnetic induction at the midpoint O of PQ is",
+      "solution": "Direction: horizontal to the left.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 93,
+        "knowledge_code": 80,
+        "know_name": "superposition of magnetic fields",
+        "course": "Physics",
+        "exer_content": "Three straight wires PQR with current flowing through them are placed parallel and perpendicular to the plane of the paper. The direction of the current in each wire is perpendicular to the plane of the paper, and the distance between any two wires is equal. The direction of the magnetic induction at the midpoint O of PQ is <TARGET><IMG>",
+        "exer_option": "Direction Horizontal Left Direction Horizontal Right Direction Vertical Up Direction Vertical Down",
+        "exer_answer": "Direction: horizontally to the left.",
+        "exer_analysis": "Direction: horizontal to the left.",
+        "score": 1
+      },
+      "id": "q_93"
+    },
+    {
+      "layer": "L0",
+      "text": "As shown in the figure, two parallel straight conductors cd and ef are vertically placed with opposite directions and equal currents. Points a and b are located in the plane of the two conductors.",
+      "solution": "Simultaneously changing the direction of the current in both conductors, the direction of the Ampere force on the CD conductor remains unchanged.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 804,
+        "knowledge_code": 52,
+        "know_name": "The interaction between parallel current-carrying straight conductors",
+        "course": "Physics",
+        "exer_content": "As shown in the figure, two parallel straight conductors cd and ef are vertically placed with opposite directions and equal currents. Points a and b are located in the plane of the two conductors.",
+        "exer_option": "b. The magnetic induction at point b is zero\nef. The wire at point a generates a magnetic field perpendicular to the plane of the paper\ncd. The wire experiences an Ampere force in the right direction and at the same time changes the direction of the current in both wires\ncd. The wire experiences an Ampere force in the same direction and the direction of the current in both wires remains unchanged",
+        "exer_answer": "At the same time, changing the direction of the current in both conductors will not change the direction of the Ampere force on the CD conductor.",
+        "exer_analysis": "Simultaneously changing the direction of the current in both conductors, the direction of the Ampere force on the CD conductor remains unchanged.",
+        "score": 1
+      },
+      "id": "q_804"
+    },
+    {
+      "layer": "L0",
+      "text": "What is the angle θ at which a smooth inclined plane should be placed so that a long conductor rod of mass m and length L, placed vertically on the inclined plane, with a uniform magnetic field perpendicular to the inclined plane and a current I flowing through the conductor rod, remains stationary on the inclined plane with gravity acceleration g?",
+      "solution": "Magnetic induction intensity magnitude direction perpendicular inclined plane inclined downward",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 441,
+        "knowledge_code": 632,
+        "know_name": "Mechanical equilibrium problems under the action of Ampere force",
+        "course": "Physics",
+        "exer_content": "What is the angle θ at which a smooth inclined plane should be placed so that a long conductor rod of mass m and length L, placed vertically on the inclined plane, with a uniform magnetic field perpendicular to the inclined plane and a current I flowing through the conductor rod, remains stationary on the inclined plane with gravity acceleration g?",
+        "exer_option": "Magnetic induction intensity size direction vertical inclined inclined upward magnetic induction intensity size direction vertical inclined inclined downward magnetic induction intensity size direction vertical inclined inclined upward magnetic induction intensity size direction vertical inclined inclined downward",
+        "exer_answer": "The magnitude and direction of the magnetic induction are perpendicular to the inclined surface and downward.",
+        "exer_analysis": "Magnetic induction intensity magnitude direction perpendicular inclined plane inclined downward",
+        "score": 1
+      },
+      "id": "q_441"
+    },
+    {
+      "layer": "L0",
+      "text": "Hang the circular wire coil with a thin wire near the energized straight wire so that both are in the same vertical plane. The straight wire fixes the coil while allowing it to move freely. The circular coil carries a current in the direction shown in the diagram.",
+      "solution": "Near straight conductor",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1861,
+        "knowledge_code": 118,
+        "know_name": "The magnetic field around the electric current and Ampere's law",
+        "course": "Physics",
+        "exer_content": "Hang the circular wire coil with a thin wire near the energized straight wire so that both are in the same vertical plane. The straight wire fixes the coil while allowing it to move freely. The circular coil carries a current in the direction shown in the diagram.",
+        "exer_option": "Occur, rotate, simultaneously, close to, straight, conductor, occur, rotate, simultaneously, move away from, far from, close to, conductor.",
+        "exer_answer": "Near the straight conductor",
+        "exer_analysis": "Near straight conductor",
+        "score": 1
+      },
+      "id": "q_1861"
+    },
+    {
+      "layer": "L0",
+      "text": "Schematic diagram of the working principle of a mass spectrometer: Charged particles are accelerated by an electric field and then enter a velocity selector. Inside the velocity selector, there is a mutually orthogonal uniform magnetic field and a uniform electric field. The magnetic induction intensity is B and the electric field intensity is E. After passing through the velocity selector in a straight line, the particles pass through the slit P on the plate S and then reach the recording particle position film A_{1}A_{2}. Below plate S, the correct statement about the uniform magnetic field intensity B_{0} is",
+      "solution": "Particle velocity selector is a device that selects particles with a certain speed. The larger the charge-to-mass ratio, the closer the particles hit the position of the slit P on the film.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1319,
+        "knowledge_code": 348,
+        "know_name": "Speed selector",
+        "course": "Physics",
+        "exer_content": "Schematic diagram of the working principle of a mass spectrometer: Charged particles are accelerated by an electric field and then enter a velocity selector. Inside the velocity selector, there is a mutually orthogonal uniform magnetic field and a uniform electric field. The magnetic induction intensity is B and the electric field intensity is E. After passing through the velocity selector in a straight line, the particles pass through the slit P on the plate S and then reach the recording particle position film A_{1}A_{2}. Below plate S, the correct statement about the uniform magnetic field intensity B_{0} is <TARGET><IMG>",
+        "exer_option": "Particle velocity selector, central, custom-made, uniform motion, velocity selector, magnetic field direction perpendicular, paper facing inward, can pass through slit P, charged particle, speed, charge ratio <TARGET> larger, particle hits film, position closer to slit P.",
+        "exer_answer": "Particle velocity selector is a device that selects particles with a certain speed. The particles with a larger charge-to-mass ratio will hit the film closer to the narrow slit P.",
+        "exer_analysis": "Particle velocity selector is a device that selects particles with a certain speed. The larger the charge-to-mass ratio, the closer the particles hit the position of the slit P on the film.",
+        "score": 1
+      },
+      "id": "q_1319"
+    },
+    {
+      "layer": "L0",
+      "text": "The student should place a permanent magnet below the coil so that the coil can rotate continuously after the battery is connected to the two metal supports.",
+      "solution": "Left and right turn shaft lower side insulation paint scraped off, left turn shaft upper and lower side insulation paint scraped off, right turn shaft lower side insulation paint scraped off.",
+      "score": 1,
+      "wrong_record": null,
+      "raw_data": {
+        "exer_id": 1597,
+        "knowledge_code": 497,
+        "know_name": "Left-hand rule (magnetic field acting on a current-carrying conductor)",
+        "course": "Physics",
+        "exer_content": "The student should place a permanent magnet below the coil so that the coil can rotate continuously after the battery is connected to the two metal supports.",
+        "exer_option": "Left, right, shaft, lower side, insulation paint, scraped off, left, right, shaft, upper and lower, both sides, insulation paint, scraped off, left, shaft, side, insulation paint, scraped off, right, shaft, lower side, insulation paint, scraped off, left, shaft, upper and lower, both sides, insulation paint, scraped off, right, shaft, lower side, insulation paint, scraped off",
+        "exer_answer": "Left and right shaft lower side insulation paint scraped off, left shaft upper and lower side insulation paint scraped off, right shaft lower side insulation paint scraped off.",
+        "exer_analysis": "Left and right turn shaft lower side insulation paint scraped off, left turn shaft upper and lower side insulation paint scraped off, right turn shaft lower side insulation paint scraped off.",
+        "score": 1
+      },
+      "id": "q_1597"
+    },
+    {
+      "layer": "L1",
+      "name": "Lorentz Force and Charged Particle Motion",
+      "definition": "The motion of a charged particle under the influence of a magnetic field, governed by the Lorentz force law (F = q(v × B)), which results in circular or helical trajectories when the velocity is perpendicular to the field, and the conditions required to confine or alter this motion (e.g., by applying an electric field or changing the particle's energy).",
+      "mastery": 0.8333333333333334,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:42:00.193916",
+      "id": "L1_0"
+    },
+    {
+      "layer": "L1",
+      "name": "Lorentz force and friction on a charged conducting loop",
+      "definition": "The motion of a charged conducting loop on an insulating rod in crossed electric and magnetic fields is governed by the Lorentz force (F = q(E + v × B)), contact forces (normal force and friction), and gravity. The key physical concept is the interplay between electromagnetic forces, which can drive or resist motion, and mechanical constraints (friction and rod geometry), which determine if sustained or oscillatory motion is possible. The loop's ability to slide depends on whether the net electromagnetic force component along the rod exceeds the maximum static friction, and whether any induced currents or forces from the loop's geometry alter this balance.",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:42:05.091635",
+      "id": "L1_1"
+    },
+    {
+      "layer": "L1",
+      "name": "Electromagnetic Induction",
+      "definition": "The process by which a changing magnetic field in a region of space induces an electromotive force (emf) and, if a closed conducting path exists, an electric current in a conductor. This is governed by Faraday's Law of Induction, which states that the magnitude of the induced emf is proportional to the rate of change of magnetic flux through a loop. The direction of the induced current is given by Lenz's Law, which states that the induced current will flow in a direction such that its own magnetic field opposes the change in the original magnetic flux that produced it.",
+      "mastery": 0.8,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:42:09.157903",
+      "id": "L1_2"
+    },
+    {
+      "layer": "L1",
+      "name": "Electromagnetic Flow Meter (Faraday's Law of Induction)",
+      "definition": "The operating principle is based on Faraday's law of electromagnetic induction. When a conductive fluid (sewage containing ions) flows through a pipe placed in a magnetic field, the moving ions experience a magnetic force (Lorentz force). This force separates positive and negative charges, accumulating them on opposite sides of the pipe (the electrode plates). This charge separation creates an induced electromotive force (EMF) or voltage across the electrodes. The magnitude of this voltage is directly proportional to the average flow velocity (v) of the fluid, the strength of the magnetic field (B), and the internal diameter of the pipe (or distance between electrodes, d), as given by the formula U = B * d * v. By measuring this voltage (U) with a voltmeter, the flow velocity can be determined, and subsequently the volumetric flow rate (q).",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:42:15.027590",
+      "id": "L1_3"
+    },
+    {
+      "layer": "L1",
+      "name": "Electromagnetic Induction (Faraday's Law and Lenz's Law)",
+      "definition": "The phenomenon where a changing magnetic flux through a closed conducting loop induces an electromotive force (EMF) and, consequently, an induced current in the loop. The direction of the induced current is determined by Lenz's Law, which states that it will oppose the change in magnetic flux that produced it.",
+      "mastery": 0.5,
+      "stability": 0.1,
+      "last_interaction": "2026-03-11T14:42:18.307728",
+      "id": "L1_4"
+    },
+    {
+      "layer": "L1",
+      "name": "Electromagnetic Induction / Lorentz Force on Moving Charges",
+      "definition": "The core concept is the interaction between a moving charged object (or conductor) and a magnetic field, governed by the Lorentz force law (F = q(v × B) for a point charge) and electromagnetic induction (Faraday's law). This includes the force exerted on a moving charge in a magnetic field, which is perpendicular to both the velocity and the magnetic field direction, and the resulting effects such as changes in motion, induced currents, or damping in conductors.",
+      "mastery": 0.5,
+      "stability": 0.1,
+      "last_interaction": "2026-03-11T14:42:22.242200",
+      "id": "L1_5"
+    },
+    {
+      "layer": "L1",
+      "name": "Charged Particle Motion in a Uniform Magnetic Field",
+      "definition": "The motion of a charged particle under the influence of a uniform magnetic field, where the magnetic force (Lorentz force) acts perpendicular to both the velocity and the field, causing the particle to follow a circular or helical path. Key characteristics include: the radius of curvature depends on mass, charge, speed, and magnetic field strength; the period of revolution is independent of speed; and the particle's trajectory is constrained by geometry when entering/exiting bounded field regions.",
+      "mastery": 0.8571428571428571,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:42:26.747618",
+      "id": "L1_6"
+    },
+    {
+      "layer": "L1",
+      "name": "Cyclotron Operation",
+      "definition": "A cyclotron is a type of particle accelerator that uses a constant magnetic field to bend charged particles into a circular path and an alternating electric field to accelerate them each time they cross the gap between two hollow, semicircular electrodes (called 'dees'). The key principle is that the time for a particle to complete a half-circle is independent of its speed and radius in a uniform magnetic field, allowing a constant-frequency alternating voltage to remain in sync with the particle's motion as it gains energy.",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:42:30.604964",
+      "id": "L1_7"
+    },
+    {
+      "layer": "L1",
+      "name": "Motional Electromotive Force (EMF) in a Plasma / Hall Effect in a Conducting Fluid",
+      "definition": "The core concept describes the generation of an electric potential (EMF) across a conductor (the metal plates PQ) when a stream of charged particles (the plasma beam) moves perpendicularly through a magnetic field. The magnetic field exerts a Lorentz force on the moving charges, separating the positive and negative particles to opposite sides (plates), thereby creating a voltage. This voltage drives a current through the external resistance R. This is a direct application of the Hall effect generalized to a moving fluid of charges (magnetohydrodynamics) and is the operating principle of devices like MHD generators.",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:42:36.116410",
+      "id": "L1_8"
+    },
+    {
+      "layer": "L1",
+      "name": "Hall effect",
+      "definition": "The Hall effect is the production of a voltage difference (the Hall voltage) across an electrical conductor, transverse to an electric current in the conductor and to an applied magnetic field perpendicular to the current. It arises due to the Lorentz force deflecting moving charge carriers (electrons or holes) to one side of the conductor, creating a measurable transverse electric field and potential difference.",
+      "mastery": 0.0,
+      "stability": 0.1,
+      "last_interaction": "2026-03-11T14:42:39.617538",
+      "id": "L1_9"
+    },
+    {
+      "layer": "L1",
+      "name": "Mass Spectrometry",
+      "definition": "A technique used to determine the mass-to-charge ratio (m/q) of charged particles by accelerating them through an electric field and then deflecting their paths with a magnetic field. The radius of the resulting circular path depends on the particle's mass, charge, and velocity, allowing different ions to be separated and identified based on their m/q ratios.",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:42:43.015604",
+      "id": "L1_10"
+    },
+    {
+      "layer": "L1",
+      "name": "Electromagnetic Induction",
+      "definition": "The process by which a changing magnetic field induces an electromotive force (emf) and, if the circuit is closed, an electric current in a conductor. In this scenario, the changing current in the helical tube (solenoid) creates a changing magnetic field. This changing field passes through the stationary copper ring, inducing a current in the ring. According to Lenz's Law, the induced current creates its own magnetic field that opposes the change causing it, resulting in a repulsive or attractive force between the ring and the solenoid.",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:42:47.080989",
+      "id": "L1_11"
+    },
+    {
+      "layer": "L1",
+      "name": "Electromagnetic Induction and the Motor Effect",
+      "definition": "The principle that a current-carrying conductor placed within a magnetic field experiences a force, causing it to move. This is the fundamental operating principle of an electric motor, where electrical energy is converted into mechanical energy (rotation).",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:42:50.936846",
+      "id": "L1_12"
+    },
+    {
+      "layer": "L1",
+      "name": "Electromagnetic Induction",
+      "definition": "The process by which a changing magnetic field in a conductor induces an electromotive force (EMF) and, if the circuit is closed, an electric current (eddy current) in that conductor or in a nearby conductor.",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:42:53.631788",
+      "id": "L1_13"
+    },
+    {
+      "layer": "L1",
+      "name": "Electromagnetic Induction and Lorentz Force",
+      "definition": "The core concept involves the interplay between changing magnetic fields and electric currents in conductors. Specifically, it covers Faraday's Law of Induction, where a changing magnetic flux induces an electromotive force (EMF) and current in a closed circuit, and the Lorentz force, where a current-carrying conductor in a magnetic field experiences a mechanical force. These principles explain how magnetic fields can generate electrical effects and how electric currents interact with magnetic fields to produce motion or equilibrium in mechanical systems.",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:42:57.435771",
+      "id": "L1_14"
+    },
+    {
+      "layer": "L2",
+      "name": "Strategy for Lorentz Force and Charged Particle Motion",
+      "strategy_type": "positive",
+      "mastery": 0.8333333333333334,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:42:57.513197",
+      "id": "L2_0"
+    },
+    {
+      "layer": "L2",
+      "name": "Treating Magnetic Force as Always Doing Work",
+      "strategy_type": "negative",
+      "trigger": "Comparing landing speeds, analyzing kinetic energy changes, seeing a force acting on a moving particle",
+      "description": "Students incorrectly assume the magnetic force (Lorentz force) on ball B changes its speed because it exerts a force perpendicular to velocity. They fail to recognize that the magnetic force only changes the direction of velocity (causing circular/helical motion), not its magnitude, and thus does zero work. They then incorrectly compare v_B to v_A and v_C as if all forces affected kinetic energy similarly.",
+      "mastery": 0.1,
+      "id": "L2_1"
+    },
+    {
+      "layer": "L2",
+      "name": "Strategy for Lorentz force and friction on a charged conducting loop",
+      "strategy_type": "positive",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:43:01.718473",
+      "id": "L2_2"
+    },
+    {
+      "layer": "L2",
+      "name": "Treating the loop as a single charged particle",
+      "strategy_type": "negative",
+      "trigger": "Keywords like 'charged loop', 'magnetic force on a loop', or 'Lorentz force'",
+      "description": "Students often incorrectly apply the Lorentz force formula F = q(v × B) to the entire loop as if it were a single point charge with net charge Q. They ignore that: 1) In a conducting loop, mobile charges redistribute to cancel electric fields inside, making the net charge typically zero for current-carrying purposes; 2) The magnetic force on a current-carrying loop comes from forces on individual charge carriers, integrated around the closed loop, often resulting in torque or net force only if the field is non-uniform; 3) Friction considerations depend on where forces act on the loop's structure, not on a hypothetical net charge.",
+      "mastery": 0.1,
+      "id": "L2_3"
+    },
+    {
+      "layer": "L2",
+      "name": "Strategy for Electromagnetic Induction",
+      "strategy_type": "positive",
+      "mastery": 0.8,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:43:07.063374",
+      "id": "L2_4"
+    },
+    {
+      "layer": "L2",
+      "name": "Magnetic Pole Attraction/Repulsion Override",
+      "strategy_type": "negative",
+      "trigger": "Swing to the right/left, move toward/away, 'which coil will attract/repel'",
+      "description": "Students incorrectly apply static magnet rules (like poles repel, opposite attract) to induced magnetic fields. They ignore the necessity of a *changing* magnetic flux and Lenz's Law, focusing only on the final polarity of the induced field relative to the inducing field, as if they were permanent magnets.",
+      "mastery": 0.1,
+      "id": "L2_5"
+    },
+    {
+      "layer": "L2",
+      "name": "Strategy for Electromagnetic Flow Meter (Faraday's Law of Induction)",
+      "strategy_type": "positive",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:43:10.934174",
+      "id": "L2_6"
+    },
+    {
+      "layer": "L2",
+      "name": "Strategy for Electromagnetic Induction (Faraday's Law and Lenz's Law)",
+      "strategy_type": "positive",
+      "mastery": 0.5,
+      "stability": 0.1,
+      "last_interaction": "2026-03-11T14:43:10.934251",
+      "id": "L2_7"
+    },
+    {
+      "layer": "L2",
+      "name": "Overreliance on Relative Motion of the Conductor",
+      "strategy_type": "negative",
+      "trigger": "Keywords: 'moves uniformly', 'from left to right', 'through the straight wire'",
+      "description": "Students incorrectly focus solely on the fact that the loop is moving relative to the wire carrying a constant current. They apply a flawed 'cutting field lines' intuition, assuming motion through any magnetic field always induces a current. They fail to recognize that for a constant current, the magnetic field is static. Since the entire loop moves through a non-uniform but time-invariant field, the magnetic flux through the loop is constant (ΔΦ/Δt = 0), resulting in zero induced EMF and current. The strategy flaw is prioritizing motion over analyzing the change in magnetic flux.",
+      "mastery": 0.1,
+      "id": "L2_8"
+    },
+    {
+      "layer": "L2",
+      "name": "Strategy for Electromagnetic Induction / Lorentz Force on Moving Charges",
+      "strategy_type": "positive",
+      "mastery": 0.5,
+      "stability": 0.1,
+      "last_interaction": "2026-03-11T14:43:16.219545",
+      "id": "L2_9"
+    },
+    {
+      "layer": "L2",
+      "name": "Misapplying the Lorentz Force Formula F = q(v × B)",
+      "strategy_type": "negative",
+      "trigger": "Keywords: 'moving charge', 'magnetic field', 'force on a ball', 'swinging through field'",
+      "description": "Students directly apply F = q(v × B) to the metal ball as a whole, assuming it acts like a single moving charge. They overlook that the ball is a conductor. In a conductor moving through a magnetic field, free electrons rearrange to create an internal electric field, resulting in an induced emf and eddy currents. The net magnetic force on the ball is not simply q(v × B) for the ball's net charge (which is zero), but a complex drag force due to energy dissipation in eddy currents. The flaw is treating a macroscopic conductor as a point charge.",
+      "mastery": 0.1,
+      "id": "L2_10"
+    },
+    {
+      "layer": "L2",
+      "name": "Strategy for Charged Particle Motion in a Uniform Magnetic Field",
+      "strategy_type": "positive",
+      "mastery": 0.8571428571428571,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:43:21.495502",
+      "id": "L2_11"
+    },
+    {
+      "layer": "L2",
+      "name": "Assuming Straight-Line Motion in a Magnetic Field",
+      "strategy_type": "negative",
+      "trigger": "Keywords: 'emitted in the direction of AB', 'different emission rates', 'square region', 'particle source at point A'",
+      "description": "Students incorrectly assume that particles emitted from point A in the direction of AB will travel in straight lines within the square region. They fail to recognize that in a uniform perpendicular magnetic field, charged particles undergo circular motion (specifically, they follow circular arcs with radius r = mv/qB). The initial direction AB is merely the tangent to the circular path at the emission point, not the actual trajectory. The particle's subsequent motion is determined by the magnetic force, not its initial emission direction alone.",
+      "mastery": 0.1,
+      "id": "L2_12"
+    },
+    {
+      "layer": "L2",
+      "name": "Strategy for Cyclotron Operation",
+      "strategy_type": "positive",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:43:26.407343",
+      "id": "L2_13"
+    },
+    {
+      "layer": "L2",
+      "name": "Treating the Cyclotron as a Constant-Velocity Device",
+      "strategy_type": "negative",
+      "trigger": "Keywords like 'constant frequency', 'resonance', 'synchronized', or 'uniform circular motion'",
+      "description": "Students often incorrectly assume the particle's speed remains constant within each dee because the electric field only acts in the gap. They fail to recognize that while the electric field accelerates the particle only at the gap, the magnetic field inside each dee causes circular motion at constant speed for that specific energy level. The key misconception is thinking the particle moves at one fixed speed throughout the entire operation, rather than understanding it undergoes a stepwise increase in speed (and thus radius) each time it crosses the gap, while moving at a constant speed only during each semi-circular path inside a dee.",
+      "mastery": 0.1,
+      "id": "L2_14"
+    },
+    {
+      "layer": "L2",
+      "name": "Strategy for Motional Electromotive Force (EMF) in a Plasma / Hall Effect in a Conducting Fluid",
+      "strategy_type": "positive",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:43:31.968963",
+      "id": "L2_15"
+    },
+    {
+      "layer": "L2",
+      "name": "Strategy for Hall effect",
+      "strategy_type": "positive",
+      "mastery": 0.0,
+      "stability": 0.1,
+      "last_interaction": "2026-03-11T14:43:31.969062",
+      "id": "L2_16"
+    },
+    {
+      "layer": "L2",
+      "name": "Misidentifying the Sign of the Hall Voltage",
+      "strategy_type": "negative",
+      "trigger": "Keywords like 'electrons move', 'voltage appears', 'front and back surfaces', and diagrams showing current direction without explicit charge carrier sign.",
+      "description": "Students often incorrectly determine the polarity (which surface becomes positive/negative) of the Hall voltage. They might apply the right-hand rule for positive charges directly to a current carried by electrons (negative charges), forgetting to either reverse the result or use the left-hand rule for negative charges. In the laptop scenario, this leads to confusion about whether the voltage U increases or decreases when the magnet approaches, and thus whether the control signal turns the screen on or off.",
+      "mastery": 0.1,
+      "id": "L2_17"
+    },
+    {
+      "layer": "L2",
+      "name": "Strategy for Mass Spectrometry",
+      "strategy_type": "positive",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:43:36.853665",
+      "id": "L2_18"
+    },
+    {
+      "layer": "L2",
+      "name": "Strategy for Electromagnetic Induction",
+      "strategy_type": "positive",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:43:36.853736",
+      "id": "L2_19"
+    },
+    {
+      "layer": "L2",
+      "name": "Magnetic Field Presence Equals Induced Current",
+      "strategy_type": "negative",
+      "trigger": "Keywords like 'magnetic field', 'flux', or 'changing' without careful qualification",
+      "description": "Students often incorrectly assume that simply having a magnetic field present, or even a changing magnetic field, is sufficient to induce a current. They overlook the necessity of a closed conducting loop and, crucially, a change in magnetic flux through the area of that loop. A stationary loop in a uniform, constant magnetic field will have zero induced current, regardless of the field's strength.",
+      "mastery": 0.1,
+      "id": "L2_20"
+    },
+    {
+      "layer": "L2",
+      "name": "Strategy for Electromagnetic Induction and the Motor Effect",
+      "strategy_type": "positive",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:43:41.146789",
+      "id": "L2_21"
+    },
+    {
+      "layer": "L2",
+      "name": "Strategy for Electromagnetic Induction",
+      "strategy_type": "positive",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:43:41.146888",
+      "id": "L2_22"
+    },
+    {
+      "layer": "L2",
+      "name": "Strategy for Electromagnetic Induction and Lorentz Force",
+      "strategy_type": "positive",
+      "mastery": 1.0,
+      "stability": 0.5,
+      "last_interaction": "2026-03-11T14:43:41.146966",
+      "id": "L2_23"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Identify the given quantities: particle charge (q), velocity vector (v), and magnetic field vector (B).",
+      "rule_type": "positive",
+      "mastery": 0.796,
+      "last_update": "2026-03-17T12:27:03.929751",
+      "id": "L3_0"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Calculate the Lorentz force vector using the formula F = q(v × B).",
+      "rule_type": "positive",
+      "mastery": 0.795,
+      "last_update": "2026-03-17T12:27:00.014971",
+      "id": "L3_1"
+    },
+    {
+      "layer": "L3",
+      "name": "Treating the cross product (v × B) as a scalar multiplication or simple vector addition, leading to a calculation of F = q * |v| * |B| instead of correctly computing the vector perpendicular to both v and B.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_0"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Apply Newton's second law (F = ma) to relate the Lorentz force to the particle's acceleration.",
+      "rule_type": "positive",
+      "mastery": 0.785,
+      "last_update": "2026-03-17T12:27:00.014974",
+      "id": "L3_2"
+    },
+    {
+      "layer": "L3",
+      "name": "Treating the Lorentz force equation (F = q(E + v × B)) as a scalar equation and directly setting its magnitude equal to m|a|, rather than correctly applying it as a vector equation to find the vector acceleration components.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_1"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Analyze the resulting motion: determine if the path is helical, circular, or linear based on the angle between v and B.",
+      "rule_type": "positive",
+      "mastery": 0.79,
+      "last_update": "2026-03-17T12:27:00.014976",
+      "id": "L3_3"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 5: Solve for specific motion parameters (e.g., radius of gyration, pitch of helix, cyclotron frequency) if required.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "last_update": "2026-03-17T12:27:00.014979",
+      "id": "L3_4"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Identify the magnetic force acting on the object in question.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_5"
+    },
+    {
+      "layer": "L3",
+      "name": "Confusing the magnetic force with the magnetic field. The error is assuming that identifying the magnetic field direction (e.g., using a compass or field lines) is equivalent to identifying the magnetic force on a specific object. The force depends on the object's charge, velocity, and orientation relative to the field, not just the field's existence or direction.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_2"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Determine the displacement of the object while the magnetic force is acting.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_6"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Calculate the work done using the dot product of the magnetic force vector and the displacement vector.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_7"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Conclude that the magnetic force performed work based on the calculation from Step 3.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_8"
+    },
+    {
+      "layer": "L3",
+      "name": "Concluding that a force performed work simply because a non-zero value was calculated for the scalar product (F ⋅ d), without recognizing that the calculation's result of zero (due to the force being perpendicular to displacement) is the correct physical answer indicating *no work* was done.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_3"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Identify the magnetic field direction and the velocity/direction of motion of the conducting loop.",
+      "rule_type": "positive",
+      "mastery": 0.807,
+      "last_update": "2026-03-17T12:27:03.929759",
+      "id": "L3_9"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Apply the right-hand rule to determine the Lorentz force direction on each segment of the moving loop.",
+      "rule_type": "positive",
+      "mastery": 0.809,
+      "last_update": "2026-03-17T12:27:03.929761",
+      "id": "L3_10"
+    },
+    {
+      "layer": "L3",
+      "name": "When applying the right-hand rule to a segment of the loop, the user incorrectly uses the direction of the loop's *overall motion* as the velocity vector for all segments, rather than the instantaneous velocity vector of the *specific charged particles* in that segment relative to the magnetic field.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_4"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Calculate the net Lorentz force on the loop by summing the vector forces from all segments.",
+      "rule_type": "positive",
+      "mastery": 0.778,
+      "last_update": "2026-03-17T12:27:03.929763",
+      "id": "L3_11"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Determine the frictional force opposing the loop's motion, considering the surface and normal force.",
+      "rule_type": "positive",
+      "mastery": 0.795,
+      "last_update": "2026-03-17T12:27:03.929766",
+      "id": "L3_12"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 5: Analyze the net force (Lorentz force minus friction) to determine the loop's acceleration or equilibrium state.",
+      "rule_type": "positive",
+      "mastery": 0.795,
+      "last_update": "2026-03-17T12:27:03.929748",
+      "id": "L3_13"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Identify the total charge of the loop by summing the charges of all individual particles within it.",
+      "rule_type": "positive",
+      "mastery": 0.801,
+      "last_update": "2026-03-17T12:27:03.929768",
+      "id": "L3_14"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Determine the center of mass (or geometric center) of the loop to locate the equivalent single particle.",
+      "rule_type": "positive",
+      "mastery": 0.798,
+      "last_update": "2026-03-17T12:27:03.929770",
+      "id": "L3_15"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Calculate the net force on the loop by applying Coulomb's law to the equivalent single charge placed at the loop's center.",
+      "rule_type": "positive",
+      "mastery": 0.798,
+      "last_update": "2026-03-17T12:27:03.929773",
+      "id": "L3_16"
+    },
+    {
+      "layer": "L3",
+      "name": "Applying Coulomb's law to the equivalent single charge as if it were a point charge interacting with another point charge, without recognizing that the 'center of charge' is a valid approximation only for the *force on a distant point charge due to the loop*, not for the *force on the loop itself* due to an external field. The error is using the loop's equivalent charge at its center to calculate the force *on the loop* from an external charge, which incorrectly treats the loop as a point object for the purpose of feeling a force, rather than correctly summing the vector forces on each differential segment of the loop.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_5"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Calculate the net torque on the loop by considering the force on the equivalent charge and its position relative to the loop's pivot point (if applicable).",
+      "rule_type": "positive",
+      "mastery": 0.798,
+      "last_update": "2026-03-17T12:27:03.929775",
+      "id": "L3_17"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Understand the basic principle of electromagnetic induction, which states that a changing magnetic field through a conductor induces an electromotive force (EMF).",
+      "rule_type": "positive",
+      "mastery": 0.806,
+      "last_update": "2026-03-17T12:26:59.865895",
+      "id": "L3_18"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Apply Faraday's Law to calculate the magnitude of the induced EMF based on the rate of change of magnetic flux.",
+      "rule_type": "positive",
+      "mastery": 0.806,
+      "last_update": "2026-03-17T12:26:59.865904",
+      "id": "L3_19"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Use Lenz's Law to determine the direction of the induced current, which opposes the change in magnetic flux that produced it.",
+      "rule_type": "positive",
+      "mastery": 0.803,
+      "last_update": "2026-03-17T12:26:59.865859",
+      "id": "L3_20"
+    },
+    {
+      "layer": "L3",
+      "name": "The student applies the rule 'opposes the change' by determining the direction of the induced magnetic field to be *opposite* to the *original/external* magnetic field, rather than opposing the *change* (increase or decrease) in the flux of that original field.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_6"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Analyze specific applications (e.g., generators, transformers) by applying these laws to the given configuration of coils, magnets, and motion.",
+      "rule_type": "positive",
+      "mastery": 0.803,
+      "last_update": "2026-03-17T12:26:59.865879",
+      "id": "L3_21"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Identify the magnetic polarity of the target object and the primary tool or platform.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_22"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Determine the required interaction (attraction or repulsion) based on the strategic objective.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_23"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Configure the primary tool's magnetic field to match (for attraction) or oppose (for repulsion) the target's polarity.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_24"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Activate the magnetic field at the calculated intensity to initiate the override force.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_25"
+    },
+    {
+      "layer": "L3",
+      "name": "Believing that the magnetic field intensity should be set to the *maximum* value to ensure the override works, rather than the precise, calculated value.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_7"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 5: Monitor and adjust the field strength to maintain the desired override effect on the target's movement or position.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_26"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Generate a magnetic field across the pipe using electromagnets",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_27"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Measure the induced voltage across electrodes placed perpendicular to the flow and magnetic field",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_28"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Calculate the flow velocity using Faraday's Law (voltage is proportional to magnetic field strength, electrode distance, and flow velocity)",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_29"
+    },
+    {
+      "layer": "L3",
+      "name": "Incorrectly assuming that the voltage measured is directly equal to the product (B * d * v), without recognizing the need for a proportionality constant or the correct multiplicative relationship, leading to a calculation like v = V_measured, instead of v = V_measured / (B * d).",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_8"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Convert the calculated flow velocity into volumetric flow rate using the known pipe cross-sectional area",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_30"
+    },
+    {
+      "layer": "L3",
+      "name": "Mistaking the formula for volumetric flow rate (Q = A * v) as Q = v / A, incorrectly dividing velocity by area instead of multiplying.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_9"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Identify the changing magnetic flux through a loop or coil.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_31"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Apply Faraday's Law to calculate the magnitude of the induced electromotive force (emf).",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_32"
+    },
+    {
+      "layer": "L3",
+      "name": "Treating the magnitude of the induced emf as simply the magnitude of the time derivative of the magnetic flux, |dΦ/dt|, without accounting for the number of turns (N) in the coil, leading to the erroneous formula |ε| = |dΦ/dt| instead of the correct |ε| = N |dΦ/dt|.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_10"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Apply Ohm's Law to find the magnitude of the induced current, if the circuit resistance is known.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_33"
+    },
+    {
+      "layer": "L3",
+      "name": "Applying Ohm's Law (I = V/R) using the magnitude of the induced emf (ε) as the voltage (V) without first determining if the emf is the actual potential difference across the circuit's resistive load. This ignores the possibility of the induced emf acting against other voltage sources or internal resistance in the circuit loop, leading to an incorrect current magnitude.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_11"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Identify the relative motion between the conductor and the magnetic field",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_34"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Determine the direction of the magnetic field lines",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_35"
+    },
+    {
+      "layer": "L3",
+      "name": "Assuming the magnetic field lines point from the geographic South Pole to the geographic North Pole, based on the analogy with Earth's geographic poles, rather than correctly applying the rule that magnetic field lines emerge from the magnetic north pole (which is near the geographic South Pole) and enter the magnetic south pole.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_12"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Apply the right-hand rule to find the direction of induced current",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_36"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 5: Analyze the resulting current and its effects on the system",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_37"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Identify the moving charge and its velocity vector.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_38"
+    },
+    {
+      "layer": "L3",
+      "name": "The learner incorrectly identifies the velocity vector of a moving charge as pointing in the direction of the conventional current (positive to negative) for a negative charge, rather than in the direction of the charge's actual physical motion.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_13"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Determine the direction and magnitude of the external magnetic field.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_39"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Apply the right-hand rule to find the direction of the magnetic force (Lorentz force).",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_40"
+    },
+    {
+      "layer": "L3",
+      "name": "When applying the right-hand rule for the magnetic force (F = q(v x B)), the user incorrectly points their fingers in the direction of the magnetic field (B) and their thumb in the direction of the charge's velocity (v), then interprets their palm as pushing in the direction of the force. This is a conflation with a different right-hand rule (e.g., for a current-carrying wire) and fails for negative charges, as it does not correctly compute the cross product v x B.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_14"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Calculate the magnitude of the force using F = qvB sin θ.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_41"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 5: Analyze the resulting motion (e.g., circular, helical, or linear) based on the force's direction relative to velocity.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_42"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Perform the cross product (v × B) to find the direction and magnitude of the vector product.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_43"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Multiply the resulting vector from the cross product by the scalar charge (q) to get the force vector (F).",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_44"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 5: Recognize common misapplications, such as forgetting the cross product, using scalar multiplication, or misaligning vector components.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_45"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Calculate the magnetic force on the particle using the Lorentz force law: F = q(v × B).",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "last_update": "2026-03-17T12:27:00.014937",
+      "id": "L3_46"
+    },
+    {
+      "layer": "L3",
+      "name": "Treating the cross product (v × B) as a scalar multiplication (v * B) or simple multiplication of magnitudes, thereby calculating F = q * v * B instead of the correct vector operation F = q(v × B), which requires considering the direction of the force as perpendicular to both v and B.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_15"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Apply Newton's second law (F = m a) to set up the equation of motion: m(dv/dt) = q(v × B).",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "last_update": "2026-03-17T12:27:00.014939",
+      "id": "L3_47"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Resolve the velocity into components parallel (v_∥) and perpendicular (v_⊥) to B. Recognize that v_∥ remains constant, while v_⊥ causes circular motion.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "last_update": "2026-03-17T12:27:00.014942",
+      "id": "L3_48"
+    },
+    {
+      "layer": "L3",
+      "name": "Believing that the velocity component parallel to the magnetic field (v_∥) is affected by the field and therefore changes, rather than recognizing it is constant because the magnetic force is always perpendicular to velocity.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_16"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 5: Determine the motion's characteristics: the constant parallel velocity, the gyroradius (r = m v_⊥ / |q| B), and the cyclotron frequency (ω_c = |q| B / m).",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "last_update": "2026-03-17T12:27:00.014944",
+      "id": "L3_49"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Identify the magnetic field's direction and strength",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_50"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Determine the particle's initial velocity vector relative to the magnetic field",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_51"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Resolve the velocity into components parallel and perpendicular to the magnetic field",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_52"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Analyze the perpendicular component for circular motion and the parallel component for constant linear motion",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_53"
+    },
+    {
+      "layer": "L3",
+      "name": "Applying the perpendicular component analysis to linear acceleration or the parallel component analysis to centripetal acceleration, based on the object's overall path shape rather than the specific force component's function. For example, analyzing the parallel component of gravity for an object in circular motion (like a pendulum at an angle) as if it were responsible for changing speed, when it is actually the perpendicular component that provides the centripetal force for circular motion.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_17"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 5: Combine the motions to describe the resulting helical or straight-line path",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_54"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Prepare and inspect the cyclotron components and safety systems",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_55"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Initialize the vacuum system and establish the required pressure",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_56"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Power on the magnet systems and set the magnetic field to the target value",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_57"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Inject and accelerate the particle beam to the desired energy level",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_58"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 5: Monitor and adjust operational parameters for stable beam extraction",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_59"
+    },
+    {
+      "layer": "L3",
+      "name": "Assuming that once a stable extraction signal is achieved, no further parameter adjustments are needed, failing to account for system drift, changing target conditions, or feedback loop latency which can degrade stability over time.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_18"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Understand that the cyclotron's magnetic field bends the particle's path into a circular orbit, while the electric field only provides brief, periodic acceleration.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_60"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Recognize that the time for one full revolution is constant for a given particle and magnetic field strength, independent of the particle's radius or speed.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_61"
+    },
+    {
+      "layer": "L3",
+      "name": "Believing that a faster particle (with a larger radius) takes more time to complete one full revolution because it has a longer path to travel, failing to recognize that the increased speed exactly compensates for the increased circumference, leaving the period (T = 2πm/(qB)) unchanged.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_19"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Synchronize the alternating electric field to reverse polarity each time the particle completes half a revolution, ensuring it is always accelerated.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_62"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Apply this synchronized acceleration at each crossing of the gap between the 'dees', causing the particle's speed and orbital radius to increase stepwise while the orbital period remains constant.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_63"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Define the system as a conducting fluid (plasma or liquid metal) moving with velocity v in the presence of a magnetic field B.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "last_update": "2026-03-17T12:27:00.014961",
+      "id": "L3_64"
+    },
+    {
+      "layer": "L3",
+      "name": "Defining the system as a 'conducting fluid' but then incorrectly assuming the fluid is stationary (v = 0) or that the magnetic field is static and not influenced by the fluid motion, thereby missing the core dynamo requirement of a moving conductor within a magnetic field.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_20"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Apply the motional EMF concept: the magnetic Lorentz force (F = q(v × B)) acts on the free charges in the fluid, separating positive and negative charges.",
+      "rule_type": "positive",
+      "mastery": 0.795,
+      "last_update": "2026-03-17T12:27:00.014963",
+      "id": "L3_65"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Calculate the resulting induced electric field within the fluid as E_ind = v × B.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_66"
+    },
+    {
+      "layer": "L3",
+      "name": "Treating the cross product as a simple scalar multiplication, calculating E_ind = v * B, instead of correctly computing the vector cross product E_ind = v × B, which requires considering the perpendicular relationship between velocity and magnetic field vectors.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_21"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Determine the current density J in the fluid using Ohm's law for a moving conductor: J = σ (E + v × B), where E is any externally applied electric field.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_67"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 5: Analyze the resulting Hall effect: the charge separation creates an internal electric field that opposes further charge motion, leading to a measurable Hall voltage perpendicular to both v and B.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_68"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Understand the basic principle of the Hall effect, where a voltage difference (Hall voltage) is generated across a conductor when a magnetic field is applied perpendicular to an electric current flowing through it.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_69"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Set up the experimental apparatus, including a Hall probe (thin semiconductor or metal plate), a stable current source, a calibrated magnet, and a voltmeter.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_70"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Apply a known magnetic field perpendicular to the plane of the Hall probe while passing a constant electric current through it.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_71"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Measure the resulting Hall voltage across the probe using the voltmeter, ensuring the contacts are on opposite sides perpendicular to the current flow.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_72"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 5: Calculate the desired quantity (e.g., magnetic field strength, charge carrier density, or Hall coefficient) using the formula V_H = (R_H * I * B) / d, where R_H is the Hall coefficient, I is the current, B is the magnetic field, and d is the thickness of the probe.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_73"
+    },
+    {
+      "layer": "L3",
+      "name": "The student incorrectly described the Hall element's role in the laptop. The problem states the Hall element and magnet control sleep mode, but the student's Step 1 focuses on a general Hall effect experiment to measure magnetic fields or material properties. The failure is in not connecting the principle to the specific application: the Hall element acts as a magnetic field sensor (switch), not a measurement tool, and its output triggers a change in computer state, not a direct measurement of B.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_22"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Apply a magnetic field perpendicular to the current flow in a conductor.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_74"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Measure the voltage difference (Hall voltage) across the conductor in the direction perpendicular to both the current and the magnetic field.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_75"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Incorrectly interpret the polarity (positive/negative sign) of the measured voltage.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_76"
+    },
+    {
+      "layer": "L3",
+      "name": "Assuming the measured voltage's sign directly indicates the physical terminal (red/black) where the positive potential is located, rather than understanding it as a relative measurement where a negative sign indicates the meter's red lead is at a lower potential than its black lead.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_23"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Conclude the charge carrier type (e.g., electrons vs. holes) based on the misinterpreted sign.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_77"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Sample Preparation and Introduction",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_78"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Ionization of Sample Molecules",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_79"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Mass Analysis and Separation of Ions",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_80"
+    },
+    {
+      "layer": "L3",
+      "name": "Assuming that the mass analyzer's primary function is to physically separate ions by mass in space, rather than understanding it as a device that uses electric or magnetic fields to filter ions based on their mass-to-charge ratio (m/z) by selectively stabilizing or destabilizing their trajectories.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_24"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Ion Detection and Signal Conversion",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_81"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 5: Data Analysis and Interpretation",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_82"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Identify a changing magnetic field in the vicinity of a closed conducting loop.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_83"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Recognize that the changing magnetic flux through the loop induces an electromotive force (EMF).",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_84"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Apply Lenz's Law to determine the direction of the induced EMF and resulting current.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_85"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 5: Conclude that the induced current will flow in the closed loop as long as the magnetic flux continues to change.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_86"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Identify the core principle of electromagnetic induction (e.g., a changing magnetic field induces a voltage in a conductor).",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_87"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Identify the core principle of the motor effect (e.g., a current-carrying conductor in a magnetic field experiences a force).",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_88"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Distinguish between the two: induction is about generating electricity from motion/change, while the motor effect is about generating motion from electricity.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_89"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Apply the right-hand rule(s) correctly for each phenomenon to determine the direction of induced current, force, or field.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_90"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 5: Solve problems by systematically applying the relevant formula (e.g., Faraday's Law for induction, F = BIL sinθ for the motor effect).",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "id": "L3_91"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 1: Identify the physical situation and the relevant law (Faraday's Law for induction, Lorentz Force for moving charges).",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "last_update": "2026-03-17T12:27:03.929778",
+      "id": "L3_92"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 2: Determine the direction of the magnetic field and its change (for induction) or the velocity of the charge (for Lorentz force).",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "last_update": "2026-03-17T12:27:03.929780",
+      "id": "L3_93"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 3: Apply the right-hand rule (or Lenz's law for induction) to determine the direction of the induced current/EMF or the force.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "last_update": "2026-03-17T12:27:03.929783",
+      "id": "L3_94"
+    },
+    {
+      "layer": "L3",
+      "name": "When applying the right-hand rule for a current-carrying wire in a magnetic field, the student consistently uses their left hand for all scenarios, or they use the right hand but point their thumb in the direction of the magnetic field (B) instead of the current (I) when determining force direction.",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "id": "L3_ERR_25"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 4: Calculate the magnitude using the appropriate formula (e.g., EMF = -dΦ/dt, F = qvB sinθ).",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "last_update": "2026-03-17T12:27:03.929785",
+      "id": "L3_95"
+    },
+    {
+      "layer": "L3",
+      "name": "Step 5: Combine the directional and quantitative results to state the final answer.",
+      "rule_type": "positive",
+      "mastery": 0.8,
+      "last_update": "2026-03-17T12:27:03.929788",
+      "id": "L3_96"
+    },
+    {
+      "layer": "L3",
+      "name": "忽略了摩擦力的作用",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "created_at": "2026-03-11T15:02:59.875845",
+      "source": "error_consolidation",
+      "id": "L3_ERR_26"
+    },
+    {
+      "layer": "L3",
+      "name": "错误地将磁场方向随意假设为垂直纸面向里，而题目中只说明磁场均匀且垂直于杆的方向，并未指定具体方向。这个假设可能影响后续洛伦兹力方向的判断，且忽略了磁场方向与电场方向、杆方向三者之间的具体几何关系需要明确才能分析。",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "created_at": "2026-03-17T12:26:59.947306",
+      "source": "error_consolidation",
+      "id": "L3_ERR_27"
+    },
+    {
+      "layer": "L3",
+      "name": "学生虽然得出了正确结论（Q=0），但思考过程中隐含了一个错误：他假设了‘每个粒子电荷为e’，这忽略了导体中除了自由电子和原子核外，可能还有其他电荷载流子（如离子），且未明确区分净电荷与微观电荷总和。实际上，导体电中性是因为正负电荷数量相等，但这里他混淆了‘总电荷’的概念，误以为需要将所有微观电荷相加，而实际上题目问的是净电荷。",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "created_at": "2026-03-17T12:26:59.985230",
+      "source": "error_consolidation",
+      "id": "L3_ERR_28"
+    },
+    {
+      "layer": "L3",
+      "name": "忽略了水平洛伦兹力对正压力的贡献。实际上，由于水平洛伦兹力的存在，杆对小环可能有侧向作用力，从而影响正压力 N，但这里错误地直接认为 N = mg。",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "created_at": "2026-03-17T12:27:00.010974",
+      "source": "error_consolidation",
+      "id": "L3_ERR_29"
+    },
+    {
+      "layer": "L3",
+      "name": "题目原文中并未给出 q、v、B 的具体数值，学生错误地自行假设了数值，而实际题目可能要求用符号表示或后续步骤才给出数值。",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "created_at": "2026-03-17T12:27:00.041293",
+      "source": "error_consolidation",
+      "id": "L3_ERR_30"
+    },
+    {
+      "layer": "L3",
+      "name": "学生没有注意到题目描述不完整且上下文矛盾（之前步骤已假设v与B平行，但此处又提到两平行板间有磁场且长度L水平放置，暗示可能存在垂直分量），但在此步骤中他只是机械地复用了之前步骤中给出的数值，没有根据新步骤的上下文重新审视或质疑这些数值的适用性。",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "created_at": "2026-03-17T12:27:03.640934",
+      "source": "error_consolidation",
+      "id": "L3_ERR_31"
+    },
+    {
+      "layer": "L3",
+      "name": "在Step 3中，错误地将加速度a直接等同于向心加速度v^2/r，并代入方程求解半径r。但实际上，在Step 3的方程q v B = m a中，加速度a应是瞬时加速度，而向心加速度是特定运动形式下的结果，不能直接作为已知量代入来推导半径。正确的步骤应是先由q v B = m a和运动分析得出a = v^2/r，再联立求解r。这里跳过了运动分析，直接假设了圆周运动并代入公式，逻辑顺序有误，但结果巧合正确。",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "created_at": "2026-03-17T12:27:03.747370",
+      "source": "error_consolidation",
+      "id": "L3_ERR_32"
+    },
+    {
+      "layer": "L3",
+      "name": "学生混淆了电动势的计算公式，误将 ε = vBL 作为最终结果，而实际上在平行板结构中，当流体充满板间且运动方向与板平行时，电动势应为 ε = vBd（其中 d 为板间距离），但这里学生未考虑电荷分离达到平衡时电场与洛伦兹力平衡的条件，直接使用了力乘距离的推导，且未注意方向或积分形式。",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "created_at": "2026-03-17T12:27:03.780868",
+      "source": "error_consolidation",
+      "id": "L3_ERR_33"
+    },
+    {
+      "layer": "L3",
+      "name": "学生忽略了题目背景：流体在平行板间水平流动，磁场垂直纸面向内，但流体是连续介质，其中的带电粒子随流体运动。对于单个带电粒子，若 v 与 B 垂直，确实做圆周运动。但学生没有考虑流体整体是导电的，电荷分离会产生电场，从而可能影响运动；且题目中已提及动生电动势 ε = vBL，这暗示了导体切割磁感线，电荷在洛伦兹力作用下积累直到电场力平衡，最终形成稳定电流，粒子可能并非做单纯的圆周运动，而是有漂移。学生错误地直接套用了孤立带电粒子在均匀磁场中的运动结论，而忽略了导体边界和电场的影响。",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "created_at": "2026-03-17T12:27:03.926282",
+      "source": "error_consolidation",
+      "id": "L3_ERR_34"
+    },
+    {
+      "layer": "L3",
+      "name": "学生误将‘整个环’理解为包含小球的系统，而实际上题目中‘环’可能指的是小球运动轨迹构成的虚拟回路，但学生直接认为环的电荷就是小球的电荷，忽略了如果存在感应或其它电荷分布的可能性，且未考虑电荷守恒或环路总电荷可能为零的情况。",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "created_at": "2026-03-17T12:27:07.290247",
+      "source": "error_consolidation",
+      "id": "L3_ERR_35"
+    },
+    {
+      "layer": "L3",
+      "name": "学生错误地应用了右手定则，可能将电荷的正负或速度方向与磁场方向的叉乘顺序弄反，导致判断洛伦兹力方向向内，而实际上根据给定信息（正电荷、逆时针、磁场向下）应为向外。",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "created_at": "2026-03-17T12:27:10.205290",
+      "source": "error_consolidation",
+      "id": "L3_ERR_36"
+    },
+    {
+      "layer": "L3",
+      "name": "学生错误地将洛伦兹力直接当作向心力，忽略了在匀速圆周运动中，洛伦兹力方向虽然径向，但大小恒定且始终指向圆心，确实提供向心力，但这里学生没有意识到题目中‘绝缘平面拉动小球’意味着绳子提供向心力，而洛伦兹力是额外的力，合力计算应包含绳子张力。此外，学生误以为‘合力’就是洛伦兹力本身，而实际上步骤3要求对‘整个回路’的洛伦兹力求和，但这里只有一个点电荷，不存在‘各段’求和，学生混淆了概念。",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "created_at": "2026-03-17T12:27:15.224388",
+      "source": "error_consolidation",
+      "id": "L3_ERR_37"
+    },
+    {
+      "layer": "L3",
+      "name": "学生忽略了电荷 q 实际为负值，但在代入公式时仍使用了正 q，导致半径表达式符号未体现负电荷的影响；此外，在向心力公式中直接使用 qvB 作为向心力大小，但未考虑洛伦兹力方向与向心力方向一致的条件实际上要求 q 为负，而表达式中未正确处理符号，导致结果在物理意义上不严谨。",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "created_at": "2026-03-17T12:27:18.297770",
+      "source": "error_consolidation",
+      "id": "L3_ERR_38"
+    },
+    {
+      "layer": "L3",
+      "name": "误用了右手定则判断洛伦兹力方向。实际上洛伦兹力公式 F = q(v × B) 中，对于正电荷，力的方向是 v × B 的方向（右手螺旋）。在逆时针圆周运动中，若 B 垂直纸面向里，v 沿切线，v × B 的方向应指向圆心（例如在顶部一点，v 向右，B 向里，v × B 向上？不对，这里错了：v 向右，B 向里，根据叉积右手定则，v × B 应是向上（即背离圆心），而不是指向圆心。学生可能错误地认为四指从 v 转向 B 的旋转方向来判定拇指方向，但正确应是右手四指从 v 沿小于180度角弯向 B，拇指方向为叉积方向。",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "created_at": "2026-03-17T12:27:21.745368",
+      "source": "error_consolidation",
+      "id": "L3_ERR_39"
+    },
+    {
+      "layer": "L3",
+      "name": "将等效单粒子的位置误认为是圆心O，但实际上带电小球本身是运动的质点，其等效单粒子就是小球自身的位置（在圆周上），而不是圆心。圆心是转动中心，不是质心位置。",
+      "rule_type": "negative",
+      "mastery": 0.0,
+      "created_at": "2026-03-17T12:27:21.823308",
+      "source": "error_consolidation",
+      "id": "L3_ERR_40"
+    }
+  ],
+  "links": [
+    {
+      "relation": "INVOLVES",
+      "weight": 0.7073644995689392,
+      "source": "q_464",
+      "target": "L1_1"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.5563991665840149,
+      "source": "q_1181",
+      "target": "L1_0"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.46937626600265503,
+      "source": "q_1871",
+      "target": "L1_6"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.5139746069908142,
+      "source": "q_1150",
+      "target": "L1_6"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.5519952774047852,
+      "source": "q_1023",
+      "target": "L1_8"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.49183061718940735,
+      "source": "q_1172",
+      "target": "L1_9"
+    },
+    {
+      "relation": "EVIDENCED_BY",
+      "source": "q_1172",
+      "target": "L3_ERR_22"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.5229102373123169,
+      "source": "q_836",
+      "target": "L1_7"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.8020950555801392,
+      "source": "q_1612",
+      "target": "L1_3"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.6671254634857178,
+      "source": "q_1650",
+      "target": "L1_10"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.5805257558822632,
+      "source": "q_1233",
+      "target": "L1_1"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.4681553840637207,
+      "source": "q_800",
+      "target": "L1_6"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.4888518154621124,
+      "source": "q_305",
+      "target": "L1_0"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.5084972977638245,
+      "source": "q_1472",
+      "target": "L1_6"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.45893600583076477,
+      "source": "q_487",
+      "target": "L1_2"
+    },
+    {
+      "relation": "EVIDENCED_BY",
+      "source": "q_816",
+      "target": "L3_ERR_13"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.48974379897117615,
+      "source": "q_1492",
+      "target": "L1_11"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.5714846849441528,
+      "source": "q_145",
+      "target": "L1_13"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.4074649214744568,
+      "source": "q_1875",
+      "target": "L1_4"
+    },
+    {
+      "relation": "EVIDENCED_BY",
+      "source": "q_1875",
+      "target": "L3_ERR_6"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.48726797103881836,
+      "source": "q_1127",
+      "target": "L1_2"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.4381125569343567,
+      "source": "q_176",
+      "target": "L1_2"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.4145803451538086,
+      "source": "q_1922",
+      "target": "L1_2"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.44449204206466675,
+      "source": "q_1005",
+      "target": "L1_2"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.4219467043876648,
+      "source": "q_483",
+      "target": "L1_14"
+    },
+    {
+      "relation": "INVOLVES",
+      "weight": 0.5690432786941528,
+      "source": "q_1319",
+      "target": "L1_10"
+    },
+    {
+      "relation": "ENABLES_STRATEGY",
+      "source": "L1_0",
+      "target": "L2_0"
+    },
+    {
+      "relation": "HAS_MISCONCEPTION",
+      "source": "L1_0",
+      "target": "L2_1"
+    },
+    {
+      "relation": "ENABLES_STRATEGY",
+      "source": "L1_1",
+      "target": "L2_2"
+    },
+    {
+      "relation": "HAS_MISCONCEPTION",
+      "source": "L1_1",
+      "target": "L2_3"
+    },
+    {
+      "relation": "ENABLES_STRATEGY",
+      "source": "L1_2",
+      "target": "L2_4"
+    },
+    {
+      "relation": "HAS_MISCONCEPTION",
+      "source": "L1_2",
+      "target": "L2_5"
+    },
+    {
+      "relation": "ENABLES_STRATEGY",
+      "source": "L1_3",
+      "target": "L2_6"
+    },
+    {
+      "relation": "ENABLES_STRATEGY",
+      "source": "L1_4",
+      "target": "L2_7"
+    },
+    {
+      "relation": "HAS_MISCONCEPTION",
+      "source": "L1_4",
+      "target": "L2_8"
+    },
+    {
+      "relation": "ENABLES_STRATEGY",
+      "source": "L1_5",
+      "target": "L2_9"
+    },
+    {
+      "relation": "HAS_MISCONCEPTION",
+      "source": "L1_5",
+      "target": "L2_10"
+    },
+    {
+      "relation": "ENABLES_STRATEGY",
+      "source": "L1_6",
+      "target": "L2_11"
+    },
+    {
+      "relation": "HAS_MISCONCEPTION",
+      "source": "L1_6",
+      "target": "L2_12"
+    },
+    {
+      "relation": "ENABLES_STRATEGY",
+      "source": "L1_7",
+      "target": "L2_13"
+    },
+    {
+      "relation": "HAS_MISCONCEPTION",
+      "source": "L1_7",
+      "target": "L2_14"
+    },
+    {
+      "relation": "ENABLES_STRATEGY",
+      "source": "L1_8",
+      "target": "L2_15"
+    },
+    {
+      "relation": "ENABLES_STRATEGY",
+      "source": "L1_9",
+      "target": "L2_16"
+    },
+    {
+      "relation": "HAS_MISCONCEPTION",
+      "source": "L1_9",
+      "target": "L2_17"
+    },
+    {
+      "relation": "ENABLES_STRATEGY",
+      "source": "L1_10",
+      "target": "L2_18"
+    },
+    {
+      "relation": "ENABLES_STRATEGY",
+      "source": "L1_11",
+      "target": "L2_19"
+    },
+    {
+      "relation": "HAS_MISCONCEPTION",
+      "source": "L1_11",
+      "target": "L2_20"
+    },
+    {
+      "relation": "ENABLES_STRATEGY",
+      "source": "L1_12",
+      "target": "L2_21"
+    },
+    {
+      "relation": "ENABLES_STRATEGY",
+      "source": "L1_13",
+      "target": "L2_22"
+    },
+    {
+      "relation": "ENABLES_STRATEGY",
+      "source": "L1_14",
+      "target": "L2_23"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_0",
+      "target": "L3_0"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_0",
+      "target": "L3_1"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_0",
+      "target": "L3_2"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_0",
+      "target": "L3_3"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 5,
+      "friction": 0.0,
+      "source": "L2_0",
+      "target": "L3_4"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_1",
+      "target": "L3_5"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_1",
+      "target": "L3_6"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_1",
+      "target": "L3_7"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_1",
+      "target": "L3_8"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_2",
+      "target": "L3_9"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_2",
+      "target": "L3_10"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_2",
+      "target": "L3_11"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_2",
+      "target": "L3_12"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 5,
+      "friction": 0.0,
+      "source": "L2_2",
+      "target": "L3_13"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_3",
+      "target": "L3_14"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_3",
+      "target": "L3_15"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_3",
+      "target": "L3_16"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_3",
+      "target": "L3_17"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_4",
+      "target": "L3_18"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_4",
+      "target": "L3_19"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_4",
+      "target": "L3_20"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_4",
+      "target": "L3_21"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_5",
+      "target": "L3_22"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_5",
+      "target": "L3_23"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_5",
+      "target": "L3_24"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_5",
+      "target": "L3_25"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 5,
+      "friction": 0.0,
+      "source": "L2_5",
+      "target": "L3_26"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_6",
+      "target": "L3_27"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_6",
+      "target": "L3_28"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_6",
+      "target": "L3_29"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_6",
+      "target": "L3_30"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_7",
+      "target": "L3_31"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_7",
+      "target": "L3_32"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.10513901710510254,
+      "source": "L2_7",
+      "target": "L3_20"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_7",
+      "target": "L3_33"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_8",
+      "target": "L3_34"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_8",
+      "target": "L3_35"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_8",
+      "target": "L3_36"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.08835721015930176,
+      "source": "L2_8",
+      "target": "L3_19"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 5,
+      "friction": 0.0,
+      "source": "L2_8",
+      "target": "L3_37"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_9",
+      "target": "L3_38"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_9",
+      "target": "L3_39"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_9",
+      "target": "L3_40"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_9",
+      "target": "L3_41"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 5,
+      "friction": 0.0,
+      "source": "L2_9",
+      "target": "L3_42"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.036042749881744385,
+      "source": "L2_10",
+      "target": "L3_0"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.05194497108459473,
+      "source": "L2_10",
+      "target": "L3_1"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_10",
+      "target": "L3_43"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_10",
+      "target": "L3_44"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 5,
+      "friction": 0.0,
+      "source": "L2_10",
+      "target": "L3_45"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.10251659154891968,
+      "source": "L2_11",
+      "target": "L3_0"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_11",
+      "target": "L3_46"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_11",
+      "target": "L3_47"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_11",
+      "target": "L3_48"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 5,
+      "friction": 0.0,
+      "source": "L2_11",
+      "target": "L3_49"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_12",
+      "target": "L3_50"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_12",
+      "target": "L3_51"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_12",
+      "target": "L3_52"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_12",
+      "target": "L3_53"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 5,
+      "friction": 0.0,
+      "source": "L2_12",
+      "target": "L3_54"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_13",
+      "target": "L3_55"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_13",
+      "target": "L3_56"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_13",
+      "target": "L3_57"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_13",
+      "target": "L3_58"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 5,
+      "friction": 0.0,
+      "source": "L2_13",
+      "target": "L3_59"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_14",
+      "target": "L3_60"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_14",
+      "target": "L3_61"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_14",
+      "target": "L3_62"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_14",
+      "target": "L3_63"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_15",
+      "target": "L3_64"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_15",
+      "target": "L3_65"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_15",
+      "target": "L3_66"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_15",
+      "target": "L3_67"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 5,
+      "friction": 0.0,
+      "source": "L2_15",
+      "target": "L3_68"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_16",
+      "target": "L3_69"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_16",
+      "target": "L3_70"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_16",
+      "target": "L3_71"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_16",
+      "target": "L3_72"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 5,
+      "friction": 0.0,
+      "source": "L2_16",
+      "target": "L3_73"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_17",
+      "target": "L3_74"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_17",
+      "target": "L3_75"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_17",
+      "target": "L3_76"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_17",
+      "target": "L3_77"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_18",
+      "target": "L3_78"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_18",
+      "target": "L3_79"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_18",
+      "target": "L3_80"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_18",
+      "target": "L3_81"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 5,
+      "friction": 0.0,
+      "source": "L2_18",
+      "target": "L3_82"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_19",
+      "target": "L3_18"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_19",
+      "target": "L3_19"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_19",
+      "target": "L3_20"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.07526254653930664,
+      "source": "L2_19",
+      "target": "L3_21"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_20",
+      "target": "L3_83"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_20",
+      "target": "L3_84"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.10154461860656738,
+      "source": "L2_20",
+      "target": "L3_19"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_20",
+      "target": "L3_85"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 5,
+      "friction": 0.0,
+      "source": "L2_20",
+      "target": "L3_86"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_21",
+      "target": "L3_87"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_21",
+      "target": "L3_88"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_21",
+      "target": "L3_89"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_21",
+      "target": "L3_90"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 5,
+      "friction": 0.0,
+      "source": "L2_21",
+      "target": "L3_91"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_22",
+      "target": "L3_18"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_22",
+      "target": "L3_19"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_22",
+      "target": "L3_20"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.07526254653930664,
+      "source": "L2_22",
+      "target": "L3_21"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 1,
+      "friction": 0.0,
+      "source": "L2_23",
+      "target": "L3_92"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 2,
+      "friction": 0.0,
+      "source": "L2_23",
+      "target": "L3_93"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 3,
+      "friction": 0.0,
+      "source": "L2_23",
+      "target": "L3_94"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 4,
+      "friction": 0.0,
+      "source": "L2_23",
+      "target": "L3_95"
+    },
+    {
+      "relation": "USES_SKILL",
+      "sequence_index": 5,
+      "friction": 0.0,
+      "source": "L2_23",
+      "target": "L3_96"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_0",
+      "target": "L3_1"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_0",
+      "target": "L3_46"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_0",
+      "target": "L3_ERR_30"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_0",
+      "target": "L3_ERR_31"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_0",
+      "target": "L3_ERR_39"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_1",
+      "target": "L3_ERR_0"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_1",
+      "target": "L3_2"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_1",
+      "target": "L3_43"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_2",
+      "target": "L3_ERR_1"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_2",
+      "target": "L3_3"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_3",
+      "target": "L3_4"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_3",
+      "target": "L3_ERR_32"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_3",
+      "target": "L3_ERR_34"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_5",
+      "target": "L3_ERR_2"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_5",
+      "target": "L3_6"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_6",
+      "target": "L3_7"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_7",
+      "target": "L3_8"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_8",
+      "target": "L3_ERR_3"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_9",
+      "target": "L3_10"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_9",
+      "target": "L3_ERR_27"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_9",
+      "target": "L3_ERR_36"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_10",
+      "target": "L3_ERR_4"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_10",
+      "target": "L3_11"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_11",
+      "target": "L3_12"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_11",
+      "target": "L3_ERR_37"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_12",
+      "target": "L3_13"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_12",
+      "target": "L3_ERR_29"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_13",
+      "target": "L3_ERR_38"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_14",
+      "target": "L3_15"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_14",
+      "target": "L3_ERR_28"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_14",
+      "target": "L3_ERR_35"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_15",
+      "target": "L3_16"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_15",
+      "target": "L3_ERR_40"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_16",
+      "target": "L3_ERR_5"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_16",
+      "target": "L3_17"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_18",
+      "target": "L3_19"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_19",
+      "target": "L3_20"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_19",
+      "target": "L3_37"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_19",
+      "target": "L3_85"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_20",
+      "target": "L3_ERR_6"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_20",
+      "target": "L3_21"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_20",
+      "target": "L3_33"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_22",
+      "target": "L3_23"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_23",
+      "target": "L3_24"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_24",
+      "target": "L3_25"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_25",
+      "target": "L3_ERR_7"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_25",
+      "target": "L3_26"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_27",
+      "target": "L3_28"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_28",
+      "target": "L3_29"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_29",
+      "target": "L3_ERR_8"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_29",
+      "target": "L3_30"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_30",
+      "target": "L3_ERR_9"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_31",
+      "target": "L3_32"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_32",
+      "target": "L3_ERR_10"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_32",
+      "target": "L3_20"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_33",
+      "target": "L3_ERR_11"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_34",
+      "target": "L3_35"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_35",
+      "target": "L3_ERR_12"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_35",
+      "target": "L3_36"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_36",
+      "target": "L3_19"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_38",
+      "target": "L3_ERR_13"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_38",
+      "target": "L3_39"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_39",
+      "target": "L3_40"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_40",
+      "target": "L3_ERR_14"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_40",
+      "target": "L3_41"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_41",
+      "target": "L3_42"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_43",
+      "target": "L3_44"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_44",
+      "target": "L3_45"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_46",
+      "target": "L3_ERR_15"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_46",
+      "target": "L3_47"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_47",
+      "target": "L3_48"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_48",
+      "target": "L3_ERR_16"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_48",
+      "target": "L3_49"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_50",
+      "target": "L3_51"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_51",
+      "target": "L3_52"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_52",
+      "target": "L3_53"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_53",
+      "target": "L3_ERR_17"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_53",
+      "target": "L3_54"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_55",
+      "target": "L3_56"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_56",
+      "target": "L3_57"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_57",
+      "target": "L3_58"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_58",
+      "target": "L3_59"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_59",
+      "target": "L3_ERR_18"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_60",
+      "target": "L3_61"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_61",
+      "target": "L3_ERR_19"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_61",
+      "target": "L3_62"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_62",
+      "target": "L3_63"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_64",
+      "target": "L3_ERR_20"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_64",
+      "target": "L3_65"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_65",
+      "target": "L3_66"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_65",
+      "target": "L3_ERR_33"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_66",
+      "target": "L3_ERR_21"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_66",
+      "target": "L3_67"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_67",
+      "target": "L3_68"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_69",
+      "target": "L3_70"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_69",
+      "target": "L3_ERR_22"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_70",
+      "target": "L3_71"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_71",
+      "target": "L3_72"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_72",
+      "target": "L3_73"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_74",
+      "target": "L3_75"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_75",
+      "target": "L3_76"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_76",
+      "target": "L3_ERR_23"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_76",
+      "target": "L3_77"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_78",
+      "target": "L3_79"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_79",
+      "target": "L3_80"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_80",
+      "target": "L3_ERR_24"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_80",
+      "target": "L3_81"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_81",
+      "target": "L3_82"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_83",
+      "target": "L3_84"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_84",
+      "target": "L3_19"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_85",
+      "target": "L3_86"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_87",
+      "target": "L3_88"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_88",
+      "target": "L3_89"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_89",
+      "target": "L3_90"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_90",
+      "target": "L3_91"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_92",
+      "target": "L3_93"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_93",
+      "target": "L3_94"
+    },
+    {
+      "relation": "CONFLICTS_WITH",
+      "source": "L3_94",
+      "target": "L3_ERR_25"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_94",
+      "target": "L3_95"
+    },
+    {
+      "relation": "NEXT_STEP_SUGGESTED",
+      "source": "L3_95",
+      "target": "L3_96"
+    }
+  ]
+}

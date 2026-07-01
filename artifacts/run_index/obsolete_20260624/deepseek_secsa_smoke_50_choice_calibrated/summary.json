@@ -1,0 +1,274 @@
+{
+  "dataset": "dbe_kt22",
+  "agent": "secsa_static_vs_evolving",
+  "n_episodes": 50,
+  "n_eval": 5,
+  "eval_split": "test",
+  "graph_path": "secsa_output/dbe_builder_graph.json",
+  "evolution_graph_path": "artifacts/runs/deepseek_secsa_smoke_50_choice_calibrated/evolving_graph.json",
+  "isolate_evolution_graph": true,
+  "allow_model_download": false,
+  "embedding_cache_dir": "/Users/zhaoziming/.cache/huggingface/hub",
+  "llm": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "base_url": "https://api.deepseek.com",
+    "temperature": 0.0,
+    "reasoning_effort": "",
+    "thinking": "disabled",
+    "timeout_seconds": 30.0,
+    "max_retries": 0,
+    "api_key_configured": true,
+    "api_key_envs": [
+      "SECSA_LLM_API_KEY",
+      "SECSA_DEEPSEEK_API_KEY",
+      "DEEPSEEK_API_KEY"
+    ]
+  },
+  "random_seed": 42,
+  "reasoner_ablations": {},
+  "static": {
+    "n": 5,
+    "metrics": {
+      "choice_accuracy": 0.4,
+      "correctness_accuracy": 0.6,
+      "has_choice_prediction": 1.0,
+      "has_correctness_prediction": 1.0,
+      "has_correctness_probability": 0.0,
+      "predicted_choice_is_correct": 0.4,
+      "predicted_correct": 0.4,
+      "predicted_correct_probability": null,
+      "true_choice_is_correct": 0.4,
+      "true_correct": 0.4,
+      "n_classification": 5,
+      "macro_f1": 0.5833333333333333,
+      "n_probability": 0,
+      "auc": null,
+      "brier_score": null,
+      "expected_calibration_error": null
+    },
+    "wrong_choice_distribution": {
+      "true_wrong": {
+        "n": 3,
+        "counts": {
+          "3": 1,
+          "drop table R": 1,
+          "{6,7}": 1
+        },
+        "distribution": {
+          "3": 0.3333333333333333,
+          "drop table R": 0.3333333333333333,
+          "{6,7}": 0.3333333333333333
+        }
+      },
+      "predicted_wrong": {
+        "n": 3,
+        "counts": {
+          "3": 1,
+          "Union": 1,
+          "drop from R": 1
+        },
+        "distribution": {
+          "3": 0.3333333333333333,
+          "Union": 0.3333333333333333,
+          "drop from R": 0.3333333333333333
+        }
+      },
+      "js_divergence": 0.6666666666666666
+    }
+  },
+  "evolving": {
+    "n": 5,
+    "metrics": {
+      "choice_accuracy": 0.2,
+      "correctness_accuracy": 0.6,
+      "has_choice_prediction": 1.0,
+      "has_correctness_prediction": 1.0,
+      "has_correctness_probability": 0.0,
+      "predicted_choice_is_correct": 0.4,
+      "predicted_correct": 0.4,
+      "predicted_correct_probability": null,
+      "true_choice_is_correct": 0.4,
+      "true_correct": 0.4,
+      "n_classification": 5,
+      "macro_f1": 0.5833333333333333,
+      "n_probability": 0,
+      "auc": null,
+      "brier_score": null,
+      "expected_calibration_error": null
+    },
+    "wrong_choice_distribution": {
+      "true_wrong": {
+        "n": 3,
+        "counts": {
+          "3": 1,
+          "drop table R": 1,
+          "{6,7}": 1
+        },
+        "distribution": {
+          "3": 0.3333333333333333,
+          "drop table R": 0.3333333333333333,
+          "{6,7}": 0.3333333333333333
+        }
+      },
+      "predicted_wrong": {
+        "n": 3,
+        "counts": {
+          "1": 1,
+          "Union": 1,
+          "drop from R": 1
+        },
+        "distribution": {
+          "1": 0.3333333333333333,
+          "Union": 0.3333333333333333,
+          "drop from R": 0.3333333333333333
+        }
+      },
+      "js_divergence": 1.0
+    }
+  },
+  "delta_metrics": {
+    "choice_accuracy": -0.2,
+    "correctness_accuracy": 0.0,
+    "has_choice_prediction": 0.0,
+    "has_correctness_prediction": 0.0,
+    "has_correctness_probability": 0.0,
+    "macro_f1": 0.0,
+    "n_classification": 0,
+    "n_probability": 0,
+    "predicted_choice_is_correct": 0.0,
+    "predicted_correct": 0.0,
+    "true_choice_is_correct": 0.0,
+    "true_correct": 0.0
+  },
+  "n_evolution_updates": 5,
+  "delta_wrong_choice_js_divergence": 0.33333333333333337,
+  "evolution": {
+    "total_evolutions": 14,
+    "episodic_memory_size": 5,
+    "worked_examples": 2,
+    "stats": {
+      "model_updates": 27,
+      "errors_consolidated": 5,
+      "chunks_created": 0
+    },
+    "recent_evolutions": [
+      {
+        "timestamp": "2026-06-10T18:43:50.239037",
+        "type": "context",
+        "changes": [
+          {
+            "action": "store_failure_case",
+            "problem_id": "q_61"
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-06-10T18:43:50.239064",
+        "type": "tool",
+        "changes": [
+          {
+            "action": "create_trap",
+            "trap_id": "L3_ERR_140",
+            "error": "混淆了DELETE和DROP的用法，错误地认为drop from可以删除所有元组。",
+            "skill": "Step 2: Confuse the SQL command for removing data (DELETE) with the command for removing the table structure (DROP)."
+          },
+          {
+            "action": "skip_duplicate",
+            "error": "混淆了DELETE和DROP，使用了错误的命令drop from来删除元组，实际上应该用DELETE",
+            "similar_to": "L3_ERR_140",
+            "dedup_method": "llm_entity_linking"
+          },
+          {
+            "action": "create_trap",
+            "trap_id": "L3_ERR_141",
+            "error": "学生混淆了删除数据和删除表结构，认为drop from R是正确的删除所有元组的命令，并且没有意识到",
+            "skill": "Step 4: Fail to recognize that the correct operation requires specifying rows (e.g., with a WHERE clause) or that removing all rows still leaves the table structure intact."
+          },
+          {
+            "action": "skip_duplicate",
+            "error": "混淆了DELETE和DROP的用法，错误地认为drop from可以删除所有元组。",
+            "similar_to": "L3_ERR_140",
+            "dedup_method": "embedding_threshold"
+          },
+          {
+            "action": "skip_duplicate",
+            "error": "混淆了DELETE和DROP，使用了错误的命令drop from来删除元组，实际上应该用DELETE",
+            "similar_to": "L3_ERR_140",
+            "dedup_method": "llm_entity_linking"
+          },
+          {
+            "action": "skip_duplicate",
+            "error": "学生混淆了删除数据和删除表结构，认为drop from R是正确的删除所有元组的命令，并且没有意识到",
+            "similar_to": "L3_ERR_141",
+            "dedup_method": "embedding_threshold"
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-06-10T18:44:05.523599",
+        "type": "model",
+        "changes": [
+          {
+            "node_id": "L3_225",
+            "old_mastery": 0.1,
+            "new_mastery": 0.2,
+            "delta": 1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_226",
+            "old_mastery": 0.1,
+            "new_mastery": 0.2,
+            "delta": 1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_227",
+            "old_mastery": 0.1,
+            "new_mastery": 0.2,
+            "delta": 1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_228",
+            "old_mastery": 0.1,
+            "new_mastery": 0.2,
+            "delta": 1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_229",
+            "old_mastery": 0.1,
+            "new_mastery": 0.2,
+            "delta": 1.0,
+            "source_count": 1
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-06-10T18:44:05.523842",
+        "type": "context",
+        "changes": [
+          {
+            "action": "store_worked_example",
+            "problem_id": "q_62"
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-06-10T18:44:05.523916",
+        "type": "prompt",
+        "changes": [
+          {
+            "node_id": "L2_53",
+            "strategy": "Confusing Join with Set Operations",
+            "old_mastery": 0.1,
+            "new_mastery": 0.2,
+            "effect": "decreased_trigger_attraction"
+          }
+        ]
+      }
+    ]
+  }
+}

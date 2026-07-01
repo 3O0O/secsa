@@ -1,0 +1,440 @@
+{
+  "dataset": "dbe_kt22",
+  "agent": "secsa_static_vs_evolving",
+  "n_episodes": 50,
+  "n_eval": 5,
+  "eval_split": "test",
+  "graph_path": "secsa_output/dbe_builder_graph.json",
+  "evolution_graph_path": "artifacts/runs/deepseek_secsa_smoke_50_kc_anchor/evolving_graph.json",
+  "isolate_evolution_graph": true,
+  "allow_model_download": false,
+  "embedding_cache_dir": "/Users/zhaoziming/.cache/huggingface/hub",
+  "llm": {
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "base_url": "https://api.deepseek.com",
+    "temperature": 0.3,
+    "reasoning_effort": "",
+    "thinking": "disabled",
+    "timeout_seconds": 30.0,
+    "max_retries": 0,
+    "api_key_configured": true,
+    "api_key_envs": [
+      "SECSA_LLM_API_KEY",
+      "SECSA_DEEPSEEK_API_KEY",
+      "DEEPSEEK_API_KEY"
+    ]
+  },
+  "random_seed": 42,
+  "reasoner_ablations": {},
+  "static": {
+    "n": 5,
+    "metrics": {
+      "choice_accuracy": 0.2,
+      "correctness_accuracy": 0.8,
+      "has_choice_prediction": 1.0,
+      "has_correctness_prediction": 1.0,
+      "has_correctness_probability": 0.0,
+      "predicted_choice_is_correct": 0.2,
+      "predicted_correct": 0.2,
+      "predicted_correct_probability": null,
+      "true_choice_is_correct": 0.4,
+      "true_correct": 0.4,
+      "n_classification": 5,
+      "macro_f1": 0.7619047619047619,
+      "n_probability": 0,
+      "auc": null,
+      "brier_score": null,
+      "expected_calibration_error": null
+    },
+    "wrong_choice_distribution": {
+      "true_wrong": {
+        "n": 3,
+        "counts": {
+          "3": 1,
+          "drop table R": 1,
+          "{6,7}": 1
+        },
+        "distribution": {
+          "3": 0.3333333333333333,
+          "drop table R": 0.3333333333333333,
+          "{6,7}": 0.3333333333333333
+        }
+      },
+      "predicted_wrong": {
+        "n": 4,
+        "counts": {
+          "1": 1,
+          "Group membership and Role": 1,
+          "drop from R": 1,
+          "{2,3,4,5}": 1
+        },
+        "distribution": {
+          "1": 0.25,
+          "Group membership and Role": 0.25,
+          "drop from R": 0.25,
+          "{2,3,4,5}": 0.25
+        }
+      },
+      "js_divergence": 1.0
+    }
+  },
+  "evolving": {
+    "n": 5,
+    "metrics": {
+      "choice_accuracy": 0.2,
+      "correctness_accuracy": 0.6,
+      "has_choice_prediction": 1.0,
+      "has_correctness_prediction": 1.0,
+      "has_correctness_probability": 0.0,
+      "predicted_choice_is_correct": 0.4,
+      "predicted_correct": 0.4,
+      "predicted_correct_probability": null,
+      "true_choice_is_correct": 0.4,
+      "true_correct": 0.4,
+      "n_classification": 5,
+      "macro_f1": 0.5833333333333333,
+      "n_probability": 0,
+      "auc": null,
+      "brier_score": null,
+      "expected_calibration_error": null
+    },
+    "wrong_choice_distribution": {
+      "true_wrong": {
+        "n": 3,
+        "counts": {
+          "3": 1,
+          "drop table R": 1,
+          "{6,7}": 1
+        },
+        "distribution": {
+          "3": 0.3333333333333333,
+          "drop table R": 0.3333333333333333,
+          "{6,7}": 0.3333333333333333
+        }
+      },
+      "predicted_wrong": {
+        "n": 3,
+        "counts": {
+          "Access control list and Ownership": 1,
+          "delete table R": 1,
+          "{2,3,4,5}": 1
+        },
+        "distribution": {
+          "Access control list and Ownership": 0.3333333333333333,
+          "delete table R": 0.3333333333333333,
+          "{2,3,4,5}": 0.3333333333333333
+        }
+      },
+      "js_divergence": 1.0
+    }
+  },
+  "delta_metrics": {
+    "choice_accuracy": 0.0,
+    "correctness_accuracy": -0.20000000000000007,
+    "has_choice_prediction": 0.0,
+    "has_correctness_prediction": 0.0,
+    "has_correctness_probability": 0.0,
+    "macro_f1": -0.1785714285714286,
+    "n_classification": 0,
+    "n_probability": 0,
+    "predicted_choice_is_correct": 0.2,
+    "predicted_correct": 0.2,
+    "true_choice_is_correct": 0.0,
+    "true_correct": 0.0
+  },
+  "n_evolution_updates": 5,
+  "delta_wrong_choice_js_divergence": 0.0,
+  "evolution": {
+    "total_evolutions": 13,
+    "episodic_memory_size": 5,
+    "worked_examples": 2,
+    "stats": {
+      "model_updates": 53,
+      "errors_consolidated": 8,
+      "chunks_created": 0
+    },
+    "recent_evolutions": [
+      {
+        "timestamp": "2026-06-10T17:50:02.215339",
+        "type": "model",
+        "changes": [
+          {
+            "node_id": "L3_100",
+            "old_mastery": 0.8,
+            "new_mastery": 0.7,
+            "delta": -1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_101",
+            "old_mastery": 0.8,
+            "new_mastery": 0.7,
+            "delta": -1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_102",
+            "old_mastery": 0.8,
+            "new_mastery": 0.7,
+            "delta": -1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_103",
+            "old_mastery": 0.8,
+            "new_mastery": 0.7,
+            "delta": -1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_214",
+            "old_mastery": 0.8,
+            "new_mastery": 0.7,
+            "delta": -1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_215",
+            "old_mastery": 0.8,
+            "new_mastery": 0.7,
+            "delta": -1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_216",
+            "old_mastery": 0.8,
+            "new_mastery": 0.7,
+            "delta": -1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_217",
+            "old_mastery": 0.1,
+            "new_mastery": 0.01,
+            "delta": -1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_218",
+            "old_mastery": 0.1,
+            "new_mastery": 0.01,
+            "delta": -1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_219",
+            "old_mastery": 0.1,
+            "new_mastery": 0.01,
+            "delta": -1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_220",
+            "old_mastery": 0.1,
+            "new_mastery": 0.01,
+            "delta": -1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_548",
+            "old_mastery": 0.8,
+            "new_mastery": 0.7,
+            "delta": -1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_549",
+            "old_mastery": 0.8,
+            "new_mastery": 0.7,
+            "delta": -1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_550",
+            "old_mastery": 0.8,
+            "new_mastery": 0.7,
+            "delta": -1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_551",
+            "old_mastery": 0.8,
+            "new_mastery": 0.7,
+            "delta": -1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_99",
+            "old_mastery": 0.8,
+            "new_mastery": 0.7,
+            "delta": -1.0,
+            "source_count": 1
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-06-10T17:50:02.215649",
+        "type": "context",
+        "changes": [
+          {
+            "action": "store_failure_case",
+            "problem_id": "q_61"
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-06-10T17:50:02.215672",
+        "type": "tool",
+        "changes": [
+          {
+            "action": "create_trap",
+            "trap_id": "L3_ERR_140",
+            "error": "错误地添加了WHERE 1=0条件，导致没有删除任何元组，而题目要求删除所有元组。",
+            "skill": "Step 2: Specify the condition that determines which rows should be deleted using a WHERE clause."
+          },
+          {
+            "action": "create_trap",
+            "trap_id": "L3_ERR_141",
+            "error": "学生正确理解了题意，没有犯错，但题目要求编造一个错误，这里故意将正确选项C误认为其他选项？实际上学生",
+            "skill": "Step 4: If the condition evaluates to true, include the tuple in the result set; otherwise, discard it."
+          },
+          {
+            "action": "create_trap",
+            "trap_id": "L3_ERR_142",
+            "error": "学生没有理解题目要求的是‘删除所有元组’的操作，而错误地认为delete from R就是正确答案，",
+            "skill": "Step 1: Identify the target for the operation (e.g., 'table R')."
+          },
+          {
+            "action": "create_trap",
+            "trap_id": "L3_ERR_143",
+            "error": "学生正确理解了DELETE和DROP的区别，但步骤2要求故意混淆两者，这里没有犯错，需要重新生成一个",
+            "skill": "Step 2: Confuse the SQL command for removing data (DELETE) with the command for removing the table structure (DROP)."
+          },
+          {
+            "action": "create_trap",
+            "trap_id": "L3_ERR_144",
+            "error": "混淆了DELETE FROM和DELETE TABLE，错误地使用了DELETE TABLE语法。",
+            "skill": "Step 3: Formulate the incorrect statement by combining the wrong command with the target (e.g., 'DELETE TABLE R' instead of 'DELETE FROM R')."
+          },
+          {
+            "action": "skip_duplicate",
+            "error": "错误地添加了WHERE 1=0条件，导致没有删除任何元组，而题目要求删除所有元组。",
+            "similar_to": "L3_ERR_140",
+            "dedup_method": "embedding_threshold"
+          },
+          {
+            "action": "skip_duplicate",
+            "error": "学生正确理解了题意，没有犯错，但题目要求编造一个错误，这里故意将正确选项C误认为其他选项？实际上学生",
+            "similar_to": "L3_ERR_141",
+            "dedup_method": "embedding_threshold"
+          },
+          {
+            "action": "skip_duplicate",
+            "error": "学生没有理解题目要求的是‘删除所有元组’的操作，而错误地认为delete from R就是正确答案，",
+            "similar_to": "L3_ERR_142",
+            "dedup_method": "embedding_threshold"
+          },
+          {
+            "action": "skip_duplicate",
+            "error": "学生正确理解了DELETE和DROP的区别，但步骤2要求故意混淆两者，这里没有犯错，需要重新生成一个",
+            "similar_to": "L3_ERR_143",
+            "dedup_method": "embedding_threshold"
+          },
+          {
+            "action": "skip_duplicate",
+            "error": "混淆了DELETE FROM和DELETE TABLE，错误地使用了DELETE TABLE语法。",
+            "similar_to": "L3_ERR_144",
+            "dedup_method": "embedding_threshold"
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-06-10T17:50:21.672017",
+        "type": "model",
+        "changes": [
+          {
+            "node_id": "L3_197",
+            "old_mastery": 0.8,
+            "new_mastery": 0.9,
+            "delta": 1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_198",
+            "old_mastery": 0.8,
+            "new_mastery": 0.9,
+            "delta": 1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_199",
+            "old_mastery": 0.8,
+            "new_mastery": 0.9,
+            "delta": 1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_221",
+            "old_mastery": 0.8,
+            "new_mastery": 0.9,
+            "delta": 1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_222",
+            "old_mastery": 0.8,
+            "new_mastery": 0.9,
+            "delta": 1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_225",
+            "old_mastery": 0.1,
+            "new_mastery": 0.2,
+            "delta": 1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_226",
+            "old_mastery": 0.1,
+            "new_mastery": 0.2,
+            "delta": 1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_227",
+            "old_mastery": 0.1,
+            "new_mastery": 0.2,
+            "delta": 1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_228",
+            "old_mastery": 0.1,
+            "new_mastery": 0.2,
+            "delta": 1.0,
+            "source_count": 1
+          },
+          {
+            "node_id": "L3_229",
+            "old_mastery": 0.1,
+            "new_mastery": 0.2,
+            "delta": 1.0,
+            "source_count": 1
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-06-10T17:50:21.672287",
+        "type": "context",
+        "changes": [
+          {
+            "action": "store_worked_example",
+            "problem_id": "q_62"
+          }
+        ]
+      }
+    ]
+  }
+}

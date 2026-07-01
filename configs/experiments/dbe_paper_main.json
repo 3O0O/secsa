@@ -1,0 +1,116 @@
+{
+  "schema_version": "secsa.paper_suite.v1",
+  "name": "dbe_paper_main",
+  "description": "Main DBE-KT22 paper suite scaffold. External or model-dependent runs declare prerequisites.",
+  "defaults": {
+    "max_episodes": null,
+    "min_history": 0,
+    "eval_split": "test",
+    "include_groups": true
+  },
+  "runs": [
+    {
+      "id": "majority_question",
+      "type": "majority_question",
+      "options": {
+        "save_packets": false
+      }
+    },
+    {
+      "id": "majority_kc",
+      "type": "majority_kc",
+      "options": {
+        "save_packets": false
+      }
+    },
+    {
+      "id": "irt_rasch",
+      "type": "irt_rasch",
+      "options": {
+        "save_packets": false
+      }
+    },
+    {
+      "id": "bkt",
+      "type": "bkt",
+      "options": {
+        "save_packets": false
+      }
+    },
+        {
+            "id": "direct_llm",
+            "type": "direct_llm",
+            "options": {
+                "llm_provider": "$SECSA_LLM_PROVIDER",
+                "llm_model": "$SECSA_LLM_MODEL",
+                "llm_base_url": "$SECSA_LLM_BASE_URL",
+                "llm_temperature": "$SECSA_LLM_TEMPERATURE",
+                "llm_reasoning_effort": "$SECSA_LLM_REASONING_EFFORT",
+                "llm_thinking": "$SECSA_LLM_THINKING",
+                "llm_timeout_seconds": "$SECSA_LLM_TIMEOUT_SECONDS",
+                "llm_max_retries": "$SECSA_LLM_MAX_RETRIES",
+                "raise_on_error": true,
+                "min_choice_prediction_rate": 0.95,
+                "min_correctness_prediction_rate": 0.95
+      }
+    },
+    {
+      "id": "agent4edu_official",
+      "type": "agent4edu_official",
+            "required_env": [
+                "AGENT4EDU_ROOT",
+                "AGENT4EDU_PYTHON"
+            ],
+      "required_paths": [
+        "agent4edu_root"
+      ],
+      "options": {
+        "agent4edu_root": "$AGENT4EDU_ROOT",
+                "students": "all",
+                "student_batch_size": 100,
+                "max_steps": 3,
+                "llm_provider": "$SECSA_LLM_PROVIDER",
+                "llm_model": "$SECSA_LLM_MODEL",
+                "llm_base_url": "$SECSA_LLM_BASE_URL",
+                "llm_temperature": "$SECSA_LLM_TEMPERATURE",
+                "llm_reasoning_effort": "$SECSA_LLM_REASONING_EFFORT",
+                "llm_thinking": "$SECSA_LLM_THINKING",
+                "llm_timeout_seconds": "$SECSA_LLM_TIMEOUT_SECONDS",
+                "llm_max_retries": "$SECSA_LLM_MAX_RETRIES",
+                "python_executable": "$AGENT4EDU_PYTHON",
+                "min_match_rate": 0.95,
+                "min_choice_prediction_rate": 0.95,
+                "min_correctness_prediction_rate": 0.95
+            }
+        },
+    {
+      "id": "secsa_static_vs_evolving",
+      "type": "secsa_evolution_comparison",
+            "required_options": [
+                "graph_path",
+                "embedding_cache_dir"
+            ],
+            "required_paths": [
+                "graph_path",
+                "embedding_cache_dir"
+            ],
+      "options": {
+        "graph_path": "artifacts/graphs/dbe_builder_graph.json",
+        "embedding_cache_dir": "$SECSA_CACHE_DIR",
+                "allow_model_download": false,
+                "llm_provider": "$SECSA_LLM_PROVIDER",
+                "llm_model": "$SECSA_LLM_MODEL",
+                "llm_base_url": "$SECSA_LLM_BASE_URL",
+                "llm_temperature": "$SECSA_LLM_TEMPERATURE",
+                "llm_reasoning_effort": "$SECSA_LLM_REASONING_EFFORT",
+                "llm_thinking": "$SECSA_LLM_THINKING",
+                "llm_timeout_seconds": "$SECSA_LLM_TIMEOUT_SECONDS",
+                "llm_max_retries": "$SECSA_LLM_MAX_RETRIES",
+        "isolate_evolution_graph": true,
+        "raise_on_error": true,
+        "min_choice_prediction_rate": 0.95,
+        "min_correctness_prediction_rate": 0.95
+      }
+    }
+  ]
+}

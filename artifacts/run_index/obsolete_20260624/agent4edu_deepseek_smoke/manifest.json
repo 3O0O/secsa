@@ -1,0 +1,210 @@
+{
+  "schema_version": "secsa.run_manifest.v1",
+  "created_at_utc": "2026-06-10T06:41:49Z",
+  "dataset": "dbe_kt22",
+  "agent": "agent4edu",
+  "n_eval": 5,
+  "artifact_files": {
+    "summary": "summary.json",
+    "packets": "packets.jsonl"
+  },
+  "config": {
+    "agent4edu_root": "/Users/zhaoziming/secsa1/secsa/Agent4Edu",
+    "export_dir": "artifacts/runs/agent4edu_deepseek_smoke/export",
+    "result_dir": "artifacts/runs/agent4edu_deepseek_smoke/official_results",
+    "max_episodes": 50,
+    "min_history": 0,
+    "eval_split": "test",
+    "students": "0",
+    "student_batch_size": 100,
+    "max_steps": 0,
+    "llm_provider": "deepseek",
+    "llm_model": "deepseek-v4-flash",
+    "llm_base_url": null,
+    "llm_api_key_envs": null,
+    "llm_temperature": null,
+    "llm_reasoning_effort": null,
+    "llm_thinking": "disabled",
+    "save_packets": true,
+    "min_match_rate": 0.0,
+    "min_choice_prediction_rate": 0.0,
+    "min_correctness_prediction_rate": 0.0
+  },
+  "summary": {
+    "n": 1,
+    "metrics": {
+      "choice_accuracy": 1.0,
+      "correctness_accuracy": 1.0,
+      "has_choice_prediction": 1.0,
+      "has_correctness_prediction": 1.0,
+      "has_correctness_probability": 0.0,
+      "predicted_choice_is_correct": 1.0,
+      "predicted_correct": 1.0,
+      "predicted_correct_probability": null,
+      "true_choice_is_correct": 1.0,
+      "true_correct": 1.0,
+      "n_classification": 1,
+      "macro_f1": 0.5,
+      "n_probability": 0,
+      "auc": null,
+      "brier_score": null,
+      "expected_calibration_error": null
+    },
+    "wrong_choice_distribution": {
+      "true_wrong": {
+        "n": 0,
+        "counts": {},
+        "distribution": {}
+      },
+      "predicted_wrong": {
+        "n": 0,
+        "counts": {},
+        "distribution": {}
+      },
+      "js_divergence": null
+    },
+    "groups": {
+      "by_question": {
+        "q_188": {
+          "n": 1,
+          "metrics": {
+            "choice_accuracy": 1.0,
+            "correctness_accuracy": 1.0,
+            "has_choice_prediction": 1.0,
+            "has_correctness_prediction": 1.0,
+            "has_correctness_probability": 0.0,
+            "predicted_choice_is_correct": 1.0,
+            "predicted_correct": 1.0,
+            "predicted_correct_probability": null,
+            "true_choice_is_correct": 1.0,
+            "true_correct": 1.0,
+            "n_classification": 1,
+            "macro_f1": 0.5,
+            "n_probability": 0,
+            "auc": null,
+            "brier_score": null,
+            "expected_calibration_error": null
+          }
+        }
+      },
+      "by_kc": {
+        "Mandatory Access Control (MAC)": {
+          "n": 1,
+          "metrics": {
+            "choice_accuracy": 1.0,
+            "correctness_accuracy": 1.0,
+            "has_choice_prediction": 1.0,
+            "has_correctness_prediction": 1.0,
+            "has_correctness_probability": 0.0,
+            "predicted_choice_is_correct": 1.0,
+            "predicted_correct": 1.0,
+            "predicted_correct_probability": null,
+            "true_choice_is_correct": 1.0,
+            "true_correct": 1.0,
+            "n_classification": 1,
+            "macro_f1": 0.5,
+            "n_probability": 0,
+            "auc": null,
+            "brier_score": null,
+            "expected_calibration_error": null
+          }
+        }
+      }
+    },
+    "dataset": "dbe_kt22",
+    "baseline": "agent4edu",
+    "n_episodes": 50,
+    "n_eval": 5,
+    "n_imported_results": 6,
+    "n_matched": 1,
+    "n_unmatched": 5,
+    "unmatched_episode_ids": [
+      "q_8",
+      "q_146",
+      "q_146",
+      "q_148",
+      "q_159"
+    ],
+    "eval_split": "test",
+    "results_path": "artifacts/runs/agent4edu_deepseek_smoke/official_results",
+    "agent4edu_root": "/Users/zhaoziming/secsa1/secsa/Agent4Edu",
+    "export_dir": "artifacts/runs/agent4edu_deepseek_smoke/export",
+    "official_result_dir": "artifacts/runs/agent4edu_deepseek_smoke/official_results",
+    "students": "0",
+    "student_batch_size": 100,
+    "n_official_batches": 1,
+    "llm_provider": "deepseek",
+    "llm": {
+      "provider": "deepseek",
+      "model": "deepseek-v4-flash",
+      "base_url": "https://api.deepseek.com",
+      "temperature": 0.3,
+      "reasoning_effort": "",
+      "thinking": "disabled",
+      "api_key_configured": true,
+      "api_key_envs": [
+        "SECSA_LLM_API_KEY",
+        "SECSA_DEEPSEEK_API_KEY",
+        "DEEPSEEK_API_KEY"
+      ]
+    },
+    "official_command": [
+      "python3.12",
+      "/Users/zhaoziming/secsa1/secsa/Agent4Edu/Code/main.py",
+      "--data-dir",
+      "/Users/zhaoziming/secsa1/secsa/artifacts/runs/agent4edu_deepseek_smoke/export/official_eval",
+      "--result-dir",
+      "/Users/zhaoziming/secsa1/secsa/artifacts/runs/agent4edu_deepseek_smoke/official_results",
+      "--students",
+      "0",
+      "--max-steps",
+      "0",
+      "--llm-provider",
+      "deepseek"
+    ],
+    "official_commands": [
+      [
+        "python3.12",
+        "/Users/zhaoziming/secsa1/secsa/Agent4Edu/Code/main.py",
+        "--data-dir",
+        "/Users/zhaoziming/secsa1/secsa/artifacts/runs/agent4edu_deepseek_smoke/export/official_eval",
+        "--result-dir",
+        "/Users/zhaoziming/secsa1/secsa/artifacts/runs/agent4edu_deepseek_smoke/official_results",
+        "--students",
+        "0",
+        "--max-steps",
+        "0",
+        "--llm-provider",
+        "deepseek"
+      ]
+    ],
+    "official_stdout_preview": "Simulating student=0, step=1, exercise=q_8\nSimulating student=0, step=2, exercise=q_146\nSimulating student=0, step=3, exercise=q_146\nSimulating student=0, step=4, exercise=q_148\nSimulating student=0, step=5, exercise=q_159\nSimulating student=0, step=6, exercise=2:2882:q_188\nFinished. Results saved to: /Users/zhaoziming/secsa1/secsa/artifacts/runs/agent4edu_deepseek_smoke/official_results\n",
+    "official_stderr_preview": "",
+    "export_summary": {
+      "dataset": "dbe_kt22",
+      "baseline": "agent4edu",
+      "n_episodes": 50,
+      "n_train": 42,
+      "n_eval": 5,
+      "eval_split": "test",
+      "output_dir": "artifacts/runs/agent4edu_deepseek_smoke/export",
+      "artifact_files": {
+        "stu_logs": "artifacts/runs/agent4edu_deepseek_smoke/export/stu_logs.json",
+        "profile": "artifacts/runs/agent4edu_deepseek_smoke/export/profile.json",
+        "know_name_list": "artifacts/runs/agent4edu_deepseek_smoke/export/know_name_list.json",
+        "know_course_list": "artifacts/runs/agent4edu_deepseek_smoke/export/know_course_list.json",
+        "kcg": "artifacts/runs/agent4edu_deepseek_smoke/export/kcg.json",
+        "cases": "artifacts/runs/agent4edu_deepseek_smoke/export/secsa_eval_cases.jsonl",
+        "truth": "artifacts/runs/agent4edu_deepseek_smoke/export/secsa_eval_truth.jsonl",
+        "official_eval_dir": "artifacts/runs/agent4edu_deepseek_smoke/export/official_eval",
+        "official_stu_logs": "artifacts/runs/agent4edu_deepseek_smoke/export/official_eval/stu_logs.json",
+        "official_profile": "artifacts/runs/agent4edu_deepseek_smoke/export/official_eval/profile.json",
+        "official_know_name_list": "artifacts/runs/agent4edu_deepseek_smoke/export/official_eval/know_name_list.json",
+        "official_know_course_list": "artifacts/runs/agent4edu_deepseek_smoke/export/official_eval/know_course_list.json",
+        "official_kcg": "artifacts/runs/agent4edu_deepseek_smoke/export/official_eval/kcg.json",
+        "official_eval_index": "artifacts/runs/agent4edu_deepseek_smoke/export/official_eval/secsa_eval_index.jsonl",
+        "manifest": "artifacts/runs/agent4edu_deepseek_smoke/export/manifest.json"
+      }
+    }
+  }
+}
