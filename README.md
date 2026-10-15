@@ -14,6 +14,9 @@ should not drive the paper narrative.
 
 ## Start Here
 
+- [docs/COLLABORATOR_BRIEFING.md](docs/COLLABORATOR_BRIEFING.md): current research decisions, implemented prototype, historical results, known risks, and unresolved method choices for new collaborators.
+- [docs/COLLABORATOR_AI_PROMPT.md](docs/COLLABORATOR_AI_PROMPT.md): a copyable read-only onboarding prompt for a collaborator's AI.
+- [docs/MIGRATION_HANDOFF.md](docs/MIGRATION_HANDOFF.md): later research discussion and migration context. The competing-error-hypotheses method remains unapproved.
 - [ROADMAP.md](ROADMAP.md): authoritative project roadmap and implementation protocol.
 - [docs/PROJECT_STRUCTURE.md](docs/PROJECT_STRUCTURE.md): directory responsibilities and recommended reading order.
 - [docs/PAPER_OUTLINE.md](docs/PAPER_OUTLINE.md): paper structure, research questions, and artifact map.
@@ -21,6 +24,12 @@ should not drive the paper narrative.
 - [docs/AGENT4EDU_BASELINE.md](docs/AGENT4EDU_BASELINE.md): Agent4Edu export/run/import workflow.
 - [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md): environment variables, cached models, and reproducible run commands.
 - [docs/GRAPH_SCHEMA.md](docs/GRAPH_SCHEMA.md): DBE-KT22 graph fields and cognitive-state semantics.
+
+The prototype and small smoke results described below do not establish the
+paper claims. Read the collaborator briefing before planning experiments or
+refactoring. A Git clone excludes the raw dataset, local Agent4Edu checkout,
+embedding cache, and current `artifacts/runs/` bundles; their presence on the
+original working machine does not imply they are available in a fresh clone.
 
 The root launcher is intentionally thin:
 
